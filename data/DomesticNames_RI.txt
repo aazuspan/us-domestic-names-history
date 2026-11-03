@@ -48,12 +48,12 @@
 1217470|Sachem Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1963|411321N|0713411W|41.2224997|-71.5696516|||0.0|0.0
 1217471|Logwood Cove|Bay|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411316N|0713438W|41.221214|-71.577279|||0.0|0.0
 1217472|Beach Plum Neck|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411323N|0713431W|41.2231585|-71.5753345|||0.0|0.0
-1217473|Beach Plum Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|411325N|0713430W|41.2236505|-71.5748974|||0.0|0.0
+1217473|Beach Plum Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|411325N|0713430W|41.2236505|-71.5748974|||0.0|0.0
 1217474|Niles Swamp|Swamp|Rhode Island|44|Washington|009|Block Island|05/21/1976|05/16/2018|Official|Board Decision|01/01/1930|411252N|0713422W|41.2143907|-71.5727052|||0.0|0.0
 1217475|Snores Rocks|Pillar|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411238N|0713445W|41.2106586|-71.5792233|||0.0|0.0
 1217476|Wash Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|411240N|0713432W|41.2111411|-71.5754362|||0.0|0.0
 1217478|Corn Neck|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411248N|0713350W|41.2134364|-71.5639449|||0.0|0.0
-1217479|Bush Lot Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1972|411257N|0713400W|41.2158277|-71.5666364|||0.0|0.0
+1217479|Bush Lot Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1972|411257N|0713400W|41.2158277|-71.5666364|||0.0|0.0
 1217480|Long Lot Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|411243N|0713400W|41.2118335|-71.5665436|||0.0|0.0
 1217481|Garden Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|10/03/2024|Official|Board Decision|01/01/1930|411233N|0713406W|41.20909|-71.56821|||0.0|0.0
 1217482|Isaiahs Gully|Bay|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411313N|0713331W|41.2203809|-71.5586672|||0.0|0.0
@@ -73,7 +73,7 @@
 1217496|Block Island State Beach|Beach|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411056N|0713355W|41.1823256|-71.5653334|||0.0|0.0
 1217497|Skippers Island|Island|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|411203N|0713438W|41.2009364|-71.5772787|||0.0|0.0
 1217498|Old Breach Cut|Bay|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411158N|0713455W|41.1995475|-71.582001|||0.0|0.0
-1217499|Gunners Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|411155N|0713513W|41.1984731|-71.5869779|||0.0|0.0
+1217499|Gunners Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|411155N|0713513W|41.1984731|-71.5869779|||0.0|0.0
 1217500|Great Salt Pond|Bay|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411131N|0713455W|41.1920475|-71.5820009|||0.0|0.0
 1217501|Harris Point|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411126N|0713425W|41.1906588|-71.5736672|||0.0|0.0
 1217503|Cormorant Point|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411128N|0713517W|41.1912142|-71.5881122|||0.0|0.0
@@ -82,9 +82,9 @@
 1217506|Charleston Beach|Beach|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411142N|0713535W|41.195103|-71.5931125|||0.0|0.0
 1217507|Grace Cove|Bay|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411113N|0713550W|41.1870474|-71.5972792|||0.0|0.0
 1217508|Grace Point|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411058N|0713618W|41.1828808|-71.6050573|||0.0|0.0
-1217509|Sandy Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|411106N|0713552W|41.1850128|-71.5976417|||0.0|0.0
+1217509|Sandy Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|411106N|0713552W|41.1850128|-71.5976417|||0.0|0.0
 1217510|New Harbor|Bay|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411058N|0713424W|41.1828811|-71.5733893|||0.0|0.0
-1217511|Jobs Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|411055N|0713439W|41.1820473|-71.5773838|||0.0|0.0
+1217511|Jobs Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|411055N|0713439W|41.1820473|-71.5773839|||0.0|0.0
 1217512|Siahs Swamp|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|411057N|0713553W|41.1826031|-71.5981125|||0.0|0.0
 1217513|Betty Pucky Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|411056N|0713502W|41.1822529|-71.5839374|||0.0|0.0
 1217514|Rodman Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|411056N|0713518W|41.1822253|-71.5882085|||0.0|0.0
@@ -92,22 +92,22 @@
 1217517|Fort Island|Island|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411043N|0713419W|41.1787145|-71.5720003|||0.0|0.0
 1217518|Harbor Pond|Bay|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411037N|0713358W|41.1770479|-71.5661667|||0.0|0.0
 1217519|Rat Island|Island|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411046N|0713418W|41.1795478|-71.5717225|||0.0|0.0
-1217520|Swede Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|411038N|0713556W|41.1771844|-71.5988592|||0.0|0.0
-1217521|Beacon Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|411032N|0713529W|41.1755858|-71.5913577|||0.0|0.0
+1217520|Swede Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|411038N|0713556W|41.1771844|-71.5988592|||0.0|0.0
+1217521|Beacon Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|411032N|0713529W|41.1755858|-71.5913577|||0.0|0.0
 1217522|Dories Cove|Bay|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1963|411025N|0713628W|41.1737142|-71.6078349|||0.0|0.0
-1217523|Mouwneit Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|411019N|0713537W|41.1719068|-71.5936217|||0.0|0.0
+1217523|Mouwneit Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|411019N|0713537W|41.1719068|-71.5936217|||0.0|0.0
 1217524|Martins Point|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411018N|0713636W|41.1717698|-71.6100573|||0.0|0.0
 1217525|Stevens Cove|Bay|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411003N|0713641W|41.1676031|-71.6114461|||0.0|0.0
 1217526|Franklin Swamp|Swamp|Rhode Island|44|Washington|009|Block Island|05/21/1976|05/16/2018|Official|Board Decision|01/01/1930|411008N|0713626W|41.1688918|-71.6071346|||0.0|0.0
 1217527|Coonimus Swamp|Swamp|Rhode Island|44|Washington|009|Block Island|05/21/1976|05/16/2018|Official|Board Decision|01/01/1930|410957N|0713632W|41.1658684|-71.6089171|||0.0|0.0
 1217528|Southwest Point|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/26/2011|Official|Board Decision|01/01/1963|410935N|0713648W|41.1598254|-71.6133905|||0.0|0.0
-1217529|Bluff Head|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|410940N|0713641W|41.1611642|-71.6113131|||0.0|0.0
-1217530|Cherry Tree Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|410943N|0713535W|41.1620393|-71.5929395|||0.0|0.0
+1217529|Bluff Head|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|410940N|0713641W|41.1611642|-71.6113131|||0.0|0.0
+1217530|Cherry Tree Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|410943N|0713535W|41.1620393|-71.5929395|||0.0|0.0
 1217531|Deep Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|410934N|0713541W|41.1594383|-71.5947372|||0.0|0.0
 1217532|Schooner Point|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|410913N|0713645W|41.1537143|-71.6125571|||0.0|0.0
 1217533|Dickens Point|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1963|410904N|0713633W|41.1512144|-71.6092235|||0.0|0.0
 1217534|Lewis Point|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1963|410850N|0713558W|41.1473256|-71.5995008|||0.0|0.0
-1217535|Plover Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1972|410903N|0713544W|41.1507575|-71.5956552|||0.0|0.0
+1217535|Plover Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1972|410903N|0713544W|41.1507575|-71.5956552|||0.0|0.0
 1217536|Black Rock Point|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1972|410847N|0713538W|41.1464924|-71.593945|||0.0|0.0
 1217537|Black Rock|Pillar|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|410838N|0713539W|41.1439924|-71.5942228|||0.0|0.0
 1217538|Split Rock Cove|Bay|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|410848N|0713528W|41.1467702|-71.5911672|||0.0|0.0
@@ -127,7 +127,7 @@
 1217552|Old Harbor Point|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|410953N|0713239W|41.164826|-71.5442211|||0.0|0.0
 1217553|Lantern Rock|Pillar|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411018N|0713306W|41.1717704|-71.5517216|||0.0|0.0
 1217555|Block Island|Island|Rhode Island|44|Washington|009|Block Island|05/21/1976|03/11/2020|Official|Board Decision|01/01/1930|411130N|0713428W|41.1917699|-71.5745006|||0.0|0.0
-1217556|Rodman Hollow|Valley|Rhode Island|44|Washington|009|Block Island|05/21/1976|12/15/2016|Official|Board Decision|01/01/1930|410855N|0713512W|41.1487292|-71.5866757|410935N|0713516W|41.1595883|-71.5878875
+1217556|Rodman Hollow|Valley|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|410855N|0713512W|41.1487292|-71.5866757|410935N|0713516W|41.1595883|-71.5878875
 1217557|Mitchell Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|10/03/2024|Official|Board Decision|01/01/1930|410908N|0713459W|41.15232|-71.58305|||0.0|0.0
 1217558|Peckham Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|410922N|0713452W|41.1561034|-71.5811289|||0.0|0.0
 1217559|Fresh Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|410938N|0713443W|41.1606409|-71.5787112|||0.0|0.0
@@ -135,12 +135,12 @@
 1217562|The Plains|Area|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|410927N|0713316W|41.1576038|-71.5544992|||0.0|0.0
 1217563|Sands Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|410922N|0713403W|41.1561587|-71.5676003|||0.0|0.0
 1217564|New Meadow Hill Swamp|Swamp|Rhode Island|44|Washington|009|Block Island|05/21/1976|05/16/2018|Official|Board Decision|01/01/1930|411022N|0713421W|41.1727275|-71.5724434|||0.0|0.0
-1217565|Sunset Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|411009N|0713404W|41.16911|-71.5677386|||0.0|0.0
+1217565|Sunset Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|411009N|0713404W|41.16911|-71.5677386|||0.0|0.0
 1217566|Great Swamp|Swamp|Rhode Island|44|Washington|009|Block Island|05/21/1976|05/16/2018|Official|Board Decision|01/01/1930|410958N|0713406W|41.1661736|-71.5684578|||0.0|0.0
 1217567|Mill Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|411020N|0713353W|41.1721177|-71.5648153|||0.0|0.0
 1217568|Mill Tail Swamp|Swamp|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|411008N|0713350W|41.1689925|-71.5639442|||0.0|0.0
 1217569|Continental Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|411005N|0713334W|41.1679593|-71.559484|||0.0|0.0
-1217570|Pilot Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|410927N|0713343W|41.1574014|-71.5618666|||0.0|0.0
+1217570|Pilot Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|410927N|0713343W|41.1574014|-71.5618666|||0.0|0.0
 1217571|John E's Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1963|410921N|0713335W|41.1558408|-71.5597239|||0.0|0.0
 1217572|Ambrose Swamp|Swamp|Rhode Island|44|Washington|009|Block Island|05/21/1976|05/16/2018|Official|Board Decision|01/01/1930|410953N|0713328W|41.1647056|-71.5578294|||0.0|0.0
 1217573|Payne Pond|Lake|Rhode Island|44|Washington|009|Block Island|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|410928N|0713321W|41.1577892|-71.555931|||0.0|0.0
@@ -181,7 +181,7 @@
 1217611|Doctor Lewis Pond|Lake|Rhode Island|44|Washington|009|Watch Hill|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|412029N|0714718W|41.3413059|-71.7882043|||0.0|0.0
 1217612|Langworthy Corner|Populated Place|Rhode Island|44|Washington|009|Watch Hill|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412031N|0714607W|41.3420446|-71.7686775|||0.0|0.0
 1217613|Dunn Corner|Populated Place|Rhode Island|44|Washington|009|Watch Hill|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412105N|0714607W|41.351489|-71.7686777|||0.0|0.0
-1217614|Rabbit Hill|Summit|Rhode Island|44|Washington|009|Watch Hill|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412140N|0714506W|41.3612027|-71.7516474|||0.0|0.0
+1217614|Rabbit Hill|Summit|Rhode Island|44|Washington|009|Watch Hill|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412140N|0714506W|41.3612027|-71.7516474|||0.0|0.0
 1217615|Bills Island|Island|Rhode Island|44|Washington|009|Quonochontaug|05/21/1976||Official|Board Decision|01/01/1930|412037N|0714304W|41.3437117|-71.7178423|||0.0|0.0
 1217616|Block Island Sound|Bay|Rhode Island|44|Washington|009|Quonochontaug|05/21/1976||Official|Board Decision|01/01/1930|411630N|0713858W|41.2751017|-71.6495051|||0.0|0.0
 1217617|Quonochontaug Breachway|Gut|Rhode Island|44|Washington|009|Quonochontaug|05/21/1976||Official|Board Decision|01/01/1972|411953N|0714305W|41.3314895|-71.7181199|||0.0|0.0
@@ -215,29 +215,29 @@
 1217645|Aguntaug Brook|Stream|Rhode Island|44|Washington|009|Ashaway|05/21/1976|02/03/2021||||412312N|0714703W|41.3867462|-71.7841266|412303N|0714727W|41.3842106|-71.7908938
 1217646|McGowan Brook|Stream|Rhode Island|44|Washington|009|Ashaway|05/21/1976||Official|Board Decision|01/01/1930|412313N|0714644W|41.3870442|-71.7789563|412310N|0714540W|41.3861111|-71.7611111
 1217647|McGowan Corners|Populated Place|Rhode Island|44|Washington|009|Ashaway|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412244N|0714542W|41.3789889|-71.7617334|||0.0|0.0
-1217648|Bumpin Hill|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412421N|0715013W|41.4059242|-71.8370133|||0.0|0.0
+1217648|Bumpin Hill|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412421N|0715013W|41.4059242|-71.8370133|||0.0|0.0
 1217649|White Rock|Populated Place|Rhode Island|44|Washington|009|Ashaway|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412401N|0715019W|41.4003772|-71.8386807|||0.0|0.0
-1217650|Mount Moriah|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412428N|0714904W|41.4078688|-71.817846|||0.0|0.0
+1217650|Mount Moriah|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412428N|0714904W|41.4078688|-71.817846|||0.0|0.0
 1217651|Stillmanville|Populated Place|Rhode Island|44|Washington|009|Ashaway|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412329N|0714922W|41.3914885|-71.8228467|||0.0|0.0
 1217652|Potter Hill|Populated Place|Rhode Island|44|Washington|009|Ashaway|05/21/1976|08/26/2011|Official|Board Decision|01/01/1930|412449N|0714756W|41.4137107|-71.7989574|||0.0|0.0
-1217653|Chase Hill|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412432N|0714639W|41.4088919|-71.7774441|||0.0|0.0
+1217653|Chase Hill|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412432N|0714639W|41.4088919|-71.7774441|||0.0|0.0
 1217654|Kedinker Island|Island|Rhode Island|44|Washington|009|Ashaway|05/21/1976||Official|Board Decision|01/01/1930|412350N|0714602W|41.397322|-71.7672895|||0.0|0.0
 1217655|South Hopkinton|Populated Place|Rhode Island|44|Washington|009|Ashaway|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412443N|0714531W|41.4120442|-71.7586784|||0.0|0.0
 1217656|Mile Brook|Stream|Rhode Island|44|Washington|009|Ashaway|05/21/1976||Official|Board Decision|01/01/1930|412453N|0714746W|41.4148218|-71.7961796|412525N|0714625W|41.4236111|-71.7736111
 1217657|Ashaway|Populated Place|Rhode Island|44|Washington|009|Ashaway|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412524N|0714708W|41.4234329|-71.7856238|||0.0|0.0
 1217658|Bethel|Populated Place|Rhode Island|44|Washington|009|Ashaway|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412543N|0714726W|41.4287106|-71.7906241|||0.0|0.0
 1217659|Ashaway River|Stream|Rhode Island|44|Washington|009|Ashaway|04/18/2023|04/18/2023|Official|Board Decision|01/01/1930|412501N|0714751W|41.416905|-71.797457|412642N|0714747W|41.444899|-71.796341
-1217660|Diamond Hill|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412608N|0714636W|41.4356467|-71.7767341|||0.0|0.0
-1217661|Maxon Hill|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412647N|0714635W|41.4464799|-71.7764564|||0.0|0.0
+1217660|Diamond Hill|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412608N|0714636W|41.4356467|-71.7767341|||0.0|0.0
+1217661|Maxon Hill|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412647N|0714635W|41.4464799|-71.7764564|||0.0|0.0
 1217662|Parmenter Brook|Stream|Rhode Island|44|Washington|009|Ashaway|05/21/1976||Official|Board Decision|01/01/1930|412640N|0714745W|41.4445438|-71.7959023|412850N|0714725W|41.4805556|-71.7902778
 1217663|Hopkinton|Populated Place|Rhode Island|44|Washington|009|Ashaway|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412740N|0714639W|41.4612105|-71.7775687|||0.0|0.0
-1217664|Champlin Hill|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412916N|0714646W|41.4877836|-71.7793829|||0.0|0.0
-1217665|Brightman Hill|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412941N|0714545W|41.4947267|-71.7625233|||0.0|0.0
+1217664|Champlin Hill|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412916N|0714646W|41.4877836|-71.7793829|||0.0|0.0
+1217665|Brightman Hill|Summit|Rhode Island|44|Washington|009|Ashaway|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412941N|0714545W|41.4947267|-71.7625233|||0.0|0.0
 1217667|Tomaquag Brook|Stream|Rhode Island|44|Washington|009|Ashaway|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|412400N|0714603W|41.4000998|-71.7675674|412822N|0714633W|41.4727778|-71.7758333
 1217668|Bradford|Populated Place|Rhode Island|44|Washington|009|Carolina|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412356N|0714413W|41.3989889|-71.7370107|||0.0|0.0
 1217669|Watchaug Pond|Lake|Rhode Island|44|Washington|009|Carolina|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|412302N|0714128W|41.3839903|-71.6911279|||0.0|0.0
 1217670|Poquiant Brook|Stream|Rhode Island|44|Washington|009|Carolina|05/21/1976||Official|Board Decision|01/01/1930|412352N|0714335W|41.3978779|-71.7264547|412328N|0714210W|41.3911111|-71.7027778
-1217671|Shumunkanuc Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412453N|0714237W|41.4146459|-71.7101533|||0.0|0.0
+1217671|Shumunkanuc Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412453N|0714237W|41.4146459|-71.7101533|||0.0|0.0
 1217672|Brudickville|Populated Place|Rhode Island|44|Washington|009|Carolina|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412504N|0714347W|41.4178778|-71.7297886|||0.0|0.0
 1217673|Cedar Swamp Brook|Stream|Rhode Island|44|Washington|009|Carolina|05/21/1976||Official|Board Decision|01/01/1930|412549N|0714204W|41.430378|-71.7011766|412548N|0713955W|41.43|-71.6652778
 1217674|Saw Mill Pond|Reservoir|Rhode Island|44|Washington|009|Carolina|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|412552N|0713942W|41.4311029|-71.6617716|||0.0|0.0
@@ -252,10 +252,10 @@
 1217683|Cross Mills Pond|Lake|Rhode Island|44|Washington|009|Carolina|05/21/1976|02/10/2021|Official|Board Decision|01/01/1972|412316N|0713808W|41.3876705|-71.6356046|||0.0|0.0
 1217684|Charlestown|Populated Place|Rhode Island|44|Washington|009|Carolina|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412259N|0713830W|41.3831566|-71.641729|||0.0|0.0
 1217685|Perry Pond|Lake|Rhode Island|44|Washington|009|Carolina|05/21/1976|04/17/2015|Official|Board Decision|01/01/1930|412255N|0713755W|41.3818108|-71.6319456|||0.0|0.0
-1217686|Border Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412329N|0713807W|41.3912953|-71.6352161|||0.0|0.0
+1217686|Border Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412329N|0713807W|41.3912953|-71.6352161|||0.0|0.0
 1217687|Hannah Clarkin Pond|Lake|Rhode Island|44|Washington|009|Carolina|05/21/1976|02/10/2021|Official|Board Decision|03/01/1933|412339N|0713808W|41.3940987|-71.6354706|||0.0|0.0
-1217688|Indian Burying Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412349N|0713759W|41.3970369|-71.6331171|||0.0|0.0
-1217689|Coon Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412752N|0714433W|41.4645355|-71.7425668|||0.0|0.0
+1217688|Indian Burying Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412349N|0713759W|41.3970369|-71.6331171|||0.0|0.0
+1217689|Coon Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412752N|0714433W|41.4645355|-71.7425668|||0.0|0.0
 1217690|Canonchet|Populated Place|Rhode Island|44|Washington|009|Carolina|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412924N|0714358W|41.4900995|-71.7328454|||0.0|0.0
 1217691|Canonchet Brook|Stream|Rhode Island|44|Washington|009|Carolina|05/21/1976||Official|Board Decision|01/01/1930|412747N|0714312W|41.4631554|-71.7200668|412945N|0714613W|41.4959325|-71.7703468
 1217692|Plain Pond|Lake|Rhode Island|44|Washington|009|Carolina|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|412806N|0714327W|41.4684373|-71.7242857|||0.0|0.0
@@ -268,7 +268,7 @@
 1217700|Diamond Pond|Lake|Rhode Island|44|Washington|009|Carolina|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|412843N|0714214W|41.4784792|-71.7038035|||0.0|0.0
 1217701|Diamond Brook|Stream|Rhode Island|44|Washington|009|Carolina|05/21/1976||Official|Board Decision|01/01/1930|412840N|0714248W|41.4778776|-71.7134001|412907N|0714207W|41.4852778|-71.7019444
 1217702|Carolina Trout Pond|Lake|Rhode Island|44|Washington|009|Carolina|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|412922N|0714216W|41.4894979|-71.7043179|||0.0|0.0
-1217703|Kenyon Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412922N|0714138W|41.4893546|-71.6937647|||0.0|0.0
+1217703|Kenyon Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412922N|0714138W|41.4893546|-71.6937647|||0.0|0.0
 1217704|Meadow Brook|Stream|Rhode Island|44|Washington|009|Carolina|05/21/1976||Official|Board Decision|01/01/1930|412559N|0714135W|41.4331558|-71.6931207|413200N|0713958W|41.5334333|-71.6661767
 1217705|White Brook|Stream|Rhode Island|44|Washington|009|Carolina|05/21/1976||Official|Board Decision|01/01/1930|412732N|0714022W|41.4589891|-71.6728426|412855N|0713955W|41.4819444|-71.6652778
 1217706|Wells Pond|Lake|Rhode Island|44|Washington|009|Carolina|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|412843N|0714018W|41.4785652|-71.6717475|||0.0|0.0
@@ -278,9 +278,9 @@
 1217710|Carolina|Populated Place|Rhode Island|44|Washington|009|Carolina|11/01/2023|11/01/2023|Official|Board Decision|01/01/1930|412725N|0713948W|41.4570447|-71.6633979|||0.0|0.0
 1217711|Taney Brook|Stream|Rhode Island|44|Washington|009|Carolina|05/21/1976||Official|Board Decision|01/01/1930|412721N|0713857W|41.4559337|-71.6492306|412920N|0713845W|41.4888889|-71.6458333
 1217712|Shannock|Populated Place|Rhode Island|44|Washington|009|Carolina|09/27/2023|09/27/2023|Official|Board Decision|01/01/1930|412654N|0713812W|41.4484339|-71.63673|||0.0|0.0
-1217713|Shannock Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412744N|0713817W|41.4623054|-71.6381232|||0.0|0.0
+1217713|Shannock Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412744N|0713817W|41.4623055|-71.6381232|||0.0|0.0
 1217714|Kenyon|Populated Place|Rhode Island|44|Washington|009|Carolina|09/27/2023|09/27/2023|Official|Board Decision|01/01/1930|412649N|0713732W|41.4470451|-71.6256185|||0.0|0.0
-1217715|Wilbur Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412931N|0713829W|41.4918755|-71.6413893|||0.0|0.0
+1217715|Wilbur Hill|Summit|Rhode Island|44|Washington|009|Carolina|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412931N|0713829W|41.4918755|-71.6413894|||0.0|0.0
 1217716|Gould Neck|Cape|Rhode Island|44|Washington|009|Carolina|05/21/1976||Official|Board Decision|01/01/1930|412527N|0713734W|41.4242676|-71.6261736|||0.0|0.0
 1217717|Allen Cove|Bay|Rhode Island|44|Washington|009|Kingston OE S|05/21/1976|04/24/2015|Official|Board Decision|01/01/1930|412211N|0713726W|41.3698153|-71.6239606|||0.0|0.0
 1217718|Sagebed Island|Island|Rhode Island|44|Washington|009|Kingston OE S|05/21/1976||Official|Board Decision|01/01/1930|412155N|0713725W|41.3653791|-71.6236724|||0.0|0.0
@@ -296,11 +296,11 @@
 1217729|Green Hill Swamp|Swamp|Rhode Island|44|Washington|009|Kingston|05/21/1976|05/16/2018|Official|Board Decision|01/01/1930|412252N|0713552W|41.3809904|-71.5977155|||0.0|0.0
 1217730|Green Hill|Populated Place|Rhode Island|44|Washington|009|Kingston OE S|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412204N|0713541W|41.3678793|-71.5947825|||0.0|0.0
 1217731|Green Hill Point|Cape|Rhode Island|44|Washington|009|Kingston OE S|05/21/1976||Official|Board Decision|01/01/1930|412154N|0713540W|41.3651016|-71.5945046|||0.0|0.0
-1217732|Green Hill|Summit|Rhode Island|44|Washington|009|Kingston OE S|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412224N|0713549W|41.3733741|-71.5970267|||0.0|0.0
+1217732|Green Hill|Summit|Rhode Island|44|Washington|009|Kingston OE S|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412224N|0713549W|41.3733741|-71.5970267|||0.0|0.0
 1217733|Trustom Pond|Lake|Rhode Island|44|Washington|009|Kingston OE S|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|412220N|0713503W|41.3723376|-71.584057|||0.0|0.0
 1217736|Burdickville|Populated Place|Rhode Island|44|Washington|009|Carolina|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412505N|0714358W|41.4181556|-71.7328442|||0.0|0.0
 1217737|Mill Pond|Lake|Rhode Island|44|Washington|009|Kingston|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|412336N|0713424W|41.3933666|-71.5733195|||0.0|0.0
-1217738|Blackberry Hill|Summit|Rhode Island|44|Washington|009|Kingston|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412300N|0713315W|41.3834266|-71.5542249|||0.0|0.0
+1217738|Blackberry Hill|Summit|Rhode Island|44|Washington|009|Kingston|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412300N|0713315W|41.3834266|-71.5542249|||0.0|0.0
 1217739|Matunuck|Populated Place|Rhode Island|44|Washington|009|Kingston|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412242N|0713245W|41.3784352|-71.5458919|||0.0|0.0
 1217740|Matunuck Point|Cape|Rhode Island|44|Washington|009|Kingston OE S|05/21/1976||Official|Board Decision|01/01/1930|412223N|0713212W|41.3731576|-71.5367247|||0.0|0.0
 1217741|Deep Hole|Bay|Rhode Island|44|Washington|009|Kingston OE S|05/21/1976|08/05/2011|Official|Board Decision|02/05/1930|412217N|0713150W|41.371491|-71.5306134|||0.0|0.0
@@ -320,12 +320,12 @@
 1217755|The Breachway|Gut|Rhode Island|44|Washington|009|East Greenwich|05/21/1976|07/28/2011|Official|Board Decision|01/01/1972|412234N|0713048W|41.3762133|-71.5133906|||0.0|0.0
 1217756|Little Comfort Island|Island|Rhode Island|44|Washington|009|Kingston|05/21/1976||Official|Board Decision|01/01/1930|412309N|0713040W|41.3859355|-71.5111685|||0.0|0.0
 1217757|West River|Stream|Rhode Island|44|Providence|007|Pawtucket|05/21/1976||Official|Board Decision|01/01/1930|415342N|0712443W|41.8950996|-71.4120016|415425N|0712835W|41.9069444|-71.4763889
-1217758|Strawberry Hill|Summit|Rhode Island|44|Washington|009|Kingston|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412328N|0713032W|41.3909806|-71.5089347|||0.0|0.0
+1217758|Strawberry Hill|Summit|Rhode Island|44|Washington|009|Kingston|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412328N|0713032W|41.3909806|-71.5089347|||0.0|0.0
 1217759|Potato Island|Island|Rhode Island|44|Washington|009|Kingston|05/21/1976||Official|Board Decision|01/01/1930|412334N|0713015W|41.39288|-71.5042239|||0.0|0.0
 1217760|Beef Island|Island|Rhode Island|44|Washington|009|Kingston|05/21/1976||Official|Board Decision|01/01/1930|412347N|0713047W|41.396491|-71.5131132|||0.0|0.0
 1217761|Thomas Point|Cape|Rhode Island|44|Washington|009|Kingston|05/21/1976||Official|Board Decision|01/01/1930|412345N|0713013W|41.3959354|-71.5036684|||0.0|0.0
 1217762|Jonathan Island|Island|Rhode Island|44|Washington|009|Kingston|05/21/1976|09/14/2011|Official|Board Decision|01/01/1930|412405N|0713008W|41.401491|-71.5022796|||0.0|0.0
-1217763|Jumping Hill|Summit|Rhode Island|44|Washington|009|Kingston|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412413N|0713045W|41.4035515|-71.5124307|||0.0|0.0
+1217763|Jumping Hill|Summit|Rhode Island|44|Washington|009|Kingston|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412413N|0713045W|41.4035515|-71.5124307|||0.0|0.0
 1217764|Turner Cove|Bay|Rhode Island|44|Washington|009|Kingston|05/21/1976||Official|Board Decision|01/01/1930|412420N|0713040W|41.4056576|-71.5111689|||0.0|0.0
 1217765|Plato Island|Island|Rhode Island|44|Washington|009|Kingston|05/21/1976||Official|Board Decision|01/01/1930|412415N|0713033W|41.4042687|-71.5092243|||0.0|0.0
 1217766|Beach Island|Island|Rhode Island|44|Washington|009|Kingston|05/21/1976||Official|Board Decision|01/01/1930|412424N|0713015W|41.4067688|-71.5042242|||0.0|0.0
@@ -340,7 +340,7 @@
 1217776|Cummock Island|Island|Rhode Island|44|Washington|009|Kingston|05/21/1976||Official|Board Decision|01/01/1930|412505N|0713019W|41.4181576|-71.5053355|||0.0|0.0
 1217777|Bull Head Pond|Lake|Rhode Island|44|Washington|009|Kingston|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|412401N|0713552W|41.4002956|-71.5977434|||0.0|0.0
 1217778|Perryville|Populated Place|Rhode Island|44|Washington|009|Kingston|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412359N|0713340W|41.3998238|-71.5611707|||0.0|0.0
-1217779|Broad Hill|Summit|Rhode Island|44|Washington|009|Kingston|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412442N|0713343W|41.4117786|-71.5620621|||0.0|0.0
+1217779|Broad Hill|Summit|Rhode Island|44|Washington|009|Kingston|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412442N|0713343W|41.4117786|-71.5620621|||0.0|0.0
 1217780|Wash Pond|Lake|Rhode Island|44|Washington|009|Kingston|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|412403N|0713302W|41.4007099|-71.5505576|||0.0|0.0
 1217781|Little Wash Pond|Lake|Rhode Island|44|Washington|009|Kingston|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|412407N|0713244W|41.4020173|-71.5456|||0.0|0.0
 1217782|Cedar Swamp Pond|Lake|Rhode Island|44|Washington|009|Kingston|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|412418N|0713229W|41.405136|-71.5413427|||0.0|0.0
@@ -431,7 +431,7 @@
 1217871|Upper Deep Hole|Lake|Rhode Island|44|Kent|003|Voluntown|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|413703N|0714613W|41.6174855|-71.7703749|||0.0|0.0
 1217872|Kelley Brook|Stream|Rhode Island|44|Kent|003|Voluntown|05/21/1976||Official|Board Decision|01/01/1930|413614N|0714503W|41.6039882|-71.7509022|413752N|0714616W|41.6312103|-71.7711805
 1217873|Blue Pond|Lake|Rhode Island|44|Washington|009|Voluntown|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|413038N|0714502W|41.5105679|-71.7504795|||0.0|0.0
-1217874|Fenner Hill|Summit|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413027N|0714412W|41.5075909|-71.7367339|||0.0|0.0
+1217874|Fenner Hill|Summit|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413027N|0714412W|41.5075909|-71.7367339|||0.0|0.0
 1217875|Hope Valley|Populated Place|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|413027N|0714258W|41.5075996|-71.7161784|||0.0|0.0
 1217876|Moscow Brook|Stream|Rhode Island|44|Washington|009|Hope Valley|05/21/1976||Official|Board Decision|01/01/1930|413127N|0714349W|41.5242662|-71.7303456|413225N|0714628W|41.540377|-71.7745137
 1217877|Moscow|Populated Place|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|413122N|0714429W|41.5228772|-71.7414571|||0.0|0.0
@@ -446,23 +446,23 @@
 1217886|Long Pond|Lake|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|413028N|0713847W|41.5079151|-71.6462732|||0.0|0.0
 1217887|No Bottom Pond|Lake|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|413034N|0713842W|41.5093654|-71.6449987|||0.0|0.0
 1217888|Hillsdale|Populated Place|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|413117N|0713825W|41.5214891|-71.6403423|||0.0|0.0
-1217889|Woody Hill|Summit|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413324N|0714457W|41.5565824|-71.7493012|||0.0|0.0
+1217889|Woody Hill|Summit|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413324N|0714457W|41.5565824|-71.7493012|||0.0|0.0
 1217890|Dawley Swamp|Swamp|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|05/16/2018|Official|Board Decision|01/01/1930|413251N|0714353W|41.5475727|-71.731496|||0.0|0.0
-1217891|Skunk Hill|Summit|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413233N|0714333W|41.542591|-71.7259003|||0.0|0.0
+1217891|Skunk Hill|Summit|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413233N|0714333W|41.542591|-71.7259003|||0.0|0.0
 1217892|Frying Pan Pond|Lake|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|10/02/2024|Official|Board Decision|01/01/1930|413255N|0714207W|41.54862|-71.70199|||0.0|0.0
 1217893|Roaring Brook|Stream|Rhode Island|44|Washington|009|Hope Valley|05/21/1976||Official|Board Decision|01/01/1930|413257N|0714218W|41.5492663|-71.705067|413557N|0713935W|41.5991667|-71.6597222
 1217894|Browning Mill Pond|Reservoir|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|413329N|0714122W|41.5581102|-71.6895624|||0.0|0.0
 1217895|Baker Brook|Stream|Rhode Island|44|Washington|009|Hope Valley|05/21/1976||Official|Board Decision|01/01/1972|413231N|0714148W|41.5420441|-71.6967333|413230N|0714032W|41.5416667|-71.6755556
 1217896|Barberville|Populated Place|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|413221N|0714155W|41.5392664|-71.6986779|||0.0|0.0
-1217897|Tefft Hill|Summit|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413320N|0714003W|41.555647|-71.667565|||0.0|0.0
+1217897|Tefft Hill|Summit|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413320N|0714003W|41.555647|-71.667565|||0.0|0.0
 1217898|Woody Hill Brook|Stream|Rhode Island|44|Washington|009|Hope Valley|05/21/1976||Official|Board Decision|01/01/1930|413350N|0714340W|41.5639884|-71.7278456|413340N|0714543W|41.5612104|-71.7620134
 1217899|Parris Brook|Stream|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|02/03/2021|Official|Board Decision|01/01/1930|413400N|0714254W|41.5667254|-71.7151028|413600N|0714644W|41.5999922|-71.7788961
 1217900|Deep Pond|Lake|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|02/18/2021|Official|Board Decision|02/05/1930|413340N|0714301W|41.5610732|-71.7169149|||0.0|0.0
-1217901|Bald Hill|Summit|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413351N|0714209W|41.5641167|-71.7025471|||0.0|0.0
+1217901|Bald Hill|Summit|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413351N|0714209W|41.5641167|-71.7025471|||0.0|0.0
 1217902|Millville|Populated Place|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|413427N|0714055W|41.5742665|-71.6820107|||0.0|0.0
 1217903|James Pond|Lake|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|413435N|0713825W|41.5763233|-71.6401955|||0.0|0.0
-1217904|Pine Hill|Summit|Rhode Island|44|Washington|009|Slocum|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413439N|0713725W|41.5776058|-71.6235811|||0.0|0.0
-1217905|Mount Tom|Summit|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413456N|0714430W|41.5820861|-71.7417425|||0.0|0.0
+1217904|Pine Hill|Summit|Rhode Island|44|Washington|009|Slocum|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413439N|0713725W|41.5776058|-71.6235811|||0.0|0.0
+1217905|Mount Tom|Summit|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413456N|0714430W|41.5820861|-71.7417425|||0.0|0.0
 1217906|Flat River|Stream|Rhode Island|44|Washington|009|Hope Valley|05/21/1976||Official|Board Decision|01/01/1972|413440N|0714313W|41.5778773|-71.7203454|413634N|0714319W|41.6094444|-71.7219444
 1217907|Phillips Brook|Stream|Rhode Island|44|Kent|003|Hope Valley|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|413634N|0714317W|41.6095439|-71.7214566|413852N|0714412W|41.6478772|-71.7367351
 1217908|Phillips Pond|Lake|Rhode Island|44|Kent|003|Hope Valley|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|413718N|0714355W|41.6216433|-71.7319207|||0.0|0.0
@@ -470,7 +470,7 @@
 1217910|Factory Brook|Stream|Rhode Island|44|Kent|003|Hope Valley|05/21/1976||Official|Board Decision|01/01/1972|413642N|0714315W|41.6117662|-71.7209011|413855N|0714302W|41.6487106|-71.71729
 1217911|Breakheart Brook|Stream|Rhode Island|44|Washington|009|Hope Valley|05/21/1976||Official|Board Decision|01/01/1972|413504N|0714256W|41.5845439|-71.715623|413908N|0714206W|41.6523218|-71.7017338
 1217912|Breakheart Pond|Lake|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|413554N|0714205W|41.5984266|-71.7012847|||0.0|0.0
-1217913|Breakheart Hill|Summit|Rhode Island|44|Kent|003|Hope Valley|05/21/1976|01/25/2021|Official|Board Decision|01/01/1972|413558N|0714041W|41.5995036|-71.6781436|||0.0|0.0
+1217913|Breakheart Hill|Summit|Rhode Island|44|Kent|003|Hope Valley|05/21/1976|08/14/2026|Official|Board Decision|01/01/1972|413558N|0714041W|41.5995036|-71.6781436|||0.0|0.0
 1217914|Wyoming Pond|Reservoir|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|413111N|0714150W|41.5196377|-71.697271|||0.0|0.0
 1217915|Raccoon Hill|Summit|Rhode Island|44|Kent|003|Hope Valley|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413707N|0714009W|41.6187024|-71.6692318|||0.0|0.0
 1217916|Austin Farm Pond|Lake|Rhode Island|44|Washington|009|Hope Valley|05/21/1976|02/18/2021|Official|Board Decision|01/01/1972|413539N|0714001W|41.5943035|-71.6669919|||0.0|0.0
@@ -533,7 +533,7 @@
 1217976|Butter Ball Rock|Pillar|Rhode Island|44|Newport|005|Newport|05/21/1976||Official|Board Decision|01/01/1930|412737N|0712149W|41.4603803|-71.3636636|||0.0|0.0
 1217977|Ragged Point|Cape|Rhode Island|44|Newport|005|Newport|05/21/1976||Official|Board Decision|01/01/1930|412741N|0712145W|41.4614914|-71.3625525|||0.0|0.0
 1217978|Rams Head|Cliff|Rhode Island|44|Newport|005|Newport|05/21/1976||Official|Board Decision|01/01/1930|412749N|0712147W|41.4637136|-71.3631081|||0.0|0.0
-1217979|Castle Hill|Summit|Rhode Island|44|Newport|005|Newport|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412748N|0712140W|41.4632959|-71.3610939|||0.0|0.0
+1217979|Castle Hill|Summit|Rhode Island|44|Newport|005|Newport|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412748N|0712140W|41.4632959|-71.3610939|||0.0|0.0
 1217980|Castle Hill Cove|Bay|Rhode Island|44|Newport|005|Newport|05/21/1976||Official|Board Decision|01/01/1930|412753N|0712132W|41.4648247|-71.3589412|||0.0|0.0
 1217981|Point of Trees|Cape|Rhode Island|44|Newport|005|Newport|05/21/1976||Official|Board Decision|01/01/1930|412810N|0712111W|41.4695468|-71.3531077|||0.0|0.0
 1217982|Brenton Village|Populated Place|Rhode Island|44|Newport|005|Newport|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412828N|0712019W|41.4745469|-71.3386628|||0.0|0.0
@@ -576,9 +576,9 @@
 1218020|Nelson Pond|Reservoir|Rhode Island|44|Newport|005|Newport|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|412938N|0711545W|41.4938509|-71.2623936|||0.0|0.0
 1218021|Hanging Rock|Pillar|Rhode Island|44|Newport|005|Newport|05/21/1976||Official|Board Decision|01/01/1930|412930N|0711530W|41.4917694|-71.2583817|||0.0|0.0
 1218022|Gardiner Pond|Reservoir|Rhode Island|44|Newport|005|Newport|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|412930N|0711515W|41.4915977|-71.2540467|||0.0|0.0
-1218023|Congdon Hill|Summit|Rhode Island|44|Washington|009|Wickford|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413134N|0712914W|41.5259837|-71.4872816|||0.0|0.0
-1218024|Ridge Hill|Summit|Rhode Island|44|Washington|009|Wickford|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413121N|0712811W|41.5226271|-71.4697987|||0.0|0.0
-1218025|Hammond Hill|Summit|Rhode Island|44|Washington|009|Wickford|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413108N|0712728W|41.5189819|-71.4578345|||0.0|0.0
+1218023|Congdon Hill|Summit|Rhode Island|44|Washington|009|Wickford|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413134N|0712914W|41.5259837|-71.4872816|||0.0|0.0
+1218024|Ridge Hill|Summit|Rhode Island|44|Washington|009|Wickford|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413121N|0712811W|41.5226271|-71.4697987|||0.0|0.0
+1218025|Hammond Hill|Summit|Rhode Island|44|Washington|009|Wickford|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413108N|0712728W|41.5189819|-71.4578345|||0.0|0.0
 1218027|Saunderstown|Populated Place|Rhode Island|44|Washington|009|Wickford|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|413028N|0712528W|41.5078795|-71.4245004|||0.0|0.0
 1218028|Great Creek|Stream|Rhode Island|44|Newport|005|Wickford|05/21/1976||Official|Board Decision|01/01/1930|413020N|0712244W|41.5056576|-71.3789427|413035N|0712220W|41.5097222|-71.3722222
 1218029|Jamestown Brook|Stream|Rhode Island|44|Newport|005|Wickford|05/21/1976||Official|Board Decision|01/01/1930|413032N|0712259W|41.5089908|-71.3831096|413206N|0712212W|41.5351019|-71.3700536
@@ -692,7 +692,7 @@
 1218142|Saint Marys Pond|Lake|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|413318N|0711613W|41.5549662|-71.2702599|||0.0|0.0
 1218143|Sisson Pond|Lake|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|413308N|0711639W|41.5522416|-71.2774103|||0.0|0.0
 1218144|Lawton Valley Reservoir|Lake|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|413355N|0711643W|41.5651652|-71.2787477|||0.0|0.0
-1218145|Lawton Valley|Valley|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|01/23/2017|Official|Board Decision|01/01/1930|413422N|0711716W|41.5728857|-71.2877734|413335N|0711652W|41.5596512|-71.2811651
+1218145|Lawton Valley|Valley|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413422N|0711716W|41.5728857|-71.2877734|413335N|0711652W|41.5596512|-71.2811651
 1218146|Lawtons|Populated Place|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|413324N|0711808W|41.5567689|-71.3022727|||0.0|0.0
 1218147|Halfway Rock|Pillar|Rhode Island|44|Newport|005|Prudence Island|05/21/1976||Official|Board Decision|01/01/1930|413351N|0711957W|41.5642687|-71.3325518|||0.0|0.0
 1218148|Fiske Rock|Pillar|Rhode Island|44|Newport|005|Prudence Island|05/21/1976||Official|Board Decision|01/01/1930|413401N|0711948W|41.5670464|-71.3300517|||0.0|0.0
@@ -700,10 +700,10 @@
 1218150|Conanicut Point|Cape|Rhode Island|44|Newport|005|Prudence Island|05/21/1976||Official|Board Decision|01/01/1930|413426N|0712219W|41.5739906|-71.3719981|||0.0|0.0
 1218151|Dyer Island|Island|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|08/11/2011|Official|Board Decision|01/01/1930|413458N|0711756W|41.5828799|-71.2989391|||0.0|0.0
 1218152|Weaver Cove|Bay|Rhode Island|44|Newport|005|Prudence Island|05/21/1976||Official|Board Decision|01/01/1930|413439N|0711711W|41.5776022|-71.2864385|||0.0|0.0
-1218153|Quaker Hill|Summit|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413458N|0711516W|41.5828443|-71.2544109|||0.0|0.0
+1218153|Quaker Hill|Summit|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413458N|0711516W|41.5828443|-71.2544109|||0.0|0.0
 1218154|Bloody Brook|Stream|Rhode Island|44|Newport|005|Prudence Island|05/21/1976||Official|Board Decision|01/01/1930|413601N|0711532W|41.60038|-71.2589372|413502N|0711529W|41.5838889|-71.2580556
-1218155|Turkey Hill|Summit|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413544N|0711547W|41.595606|-71.2629342|||0.0|0.0
-1218156|Almy Hill|Summit|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413559N|0711604W|41.5997627|-71.2678259|||0.0|0.0
+1218155|Turkey Hill|Summit|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413544N|0711547W|41.595606|-71.2629342|||0.0|0.0
+1218156|Almy Hill|Summit|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413559N|0711604W|41.5997627|-71.2678259|||0.0|0.0
 1218157|Melville Ponds|Lake|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|413529N|0711641W|41.591446|-71.2780127|||0.0|0.0
 1218158|Melville|Populated Place|Rhode Island|44|Newport|005|Prudence Island|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|413513N|0711700W|41.5870465|-71.2833829|||0.0|0.0
 1218159|Coggeshall Point|Cape|Rhode Island|44|Newport|005|Prudence Island|05/21/1976||Official|Board Decision|01/01/1930|413534N|0711709W|41.5928799|-71.285883|||0.0|0.0
@@ -775,18 +775,18 @@
 1218229|Coney Brook|Stream|Rhode Island|44|Kent|003|Oneco|05/21/1976||Official|Board Decision|01/01/1930|413757N|0714613W|41.6325992|-71.7703471|413856N|0714534W|41.6488889|-71.7594444
 1218230|Tillinghast Pond|Lake|Rhode Island|44|Kent|003|Oneco|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|413853N|0714520W|41.6481039|-71.7556015|||0.0|0.0
 1218231|Arnold Pond|Reservoir|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|05/18/2018|Official|Board Decision|01/01/1930|413955N|0714450W|41.6652363|-71.7473488|||0.0|0.0
-1218233|Fox Hill|Summit|Rhode Island|44|Kent|003|Oneco|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414103N|0714517W|41.6842575|-71.7547906|||0.0|0.0
+1218233|Fox Hill|Summit|Rhode Island|44|Kent|003|Oneco|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414103N|0714517W|41.6842575|-71.7547906|||0.0|0.0
 1218234|Roaring Brook|Stream|Rhode Island|44|Kent|003|Oneco|05/21/1976||Official|Board Decision|01/01/1930|414121N|0714613W|41.6892659|-71.7703473|413936N|0714336W|41.6600994|-71.7267348
 1218235|Bucks Horn Brook|Stream|Rhode Island|44|Kent|003|Oneco|05/21/1976||Official|Board Decision|01/01/1930|414140N|0714553W|41.6945437|-71.7647916|414121N|0714242W|41.6892662|-71.7117343
 1218236|Carbuncle Pond|Lake|Rhode Island|44|Kent|003|Oneco|05/21/1976|05/18/2018|Official|Board Decision|01/01/1930|414153N|0714625W|41.6979911|-71.7734866|||0.0|0.0
-1218237|Carbuncle Hill|Summit|Rhode Island|44|Kent|003|Oneco|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414233N|0714554W|41.7091293|-71.7650663|||0.0|0.0
+1218237|Carbuncle Hill|Summit|Rhode Island|44|Kent|003|Oneco|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414233N|0714554W|41.7091293|-71.7650663|||0.0|0.0
 1218238|Rice City|Populated Place|Rhode Island|44|Kent|003|Oneco|05/21/1976|06/07/2022|Official|Board Decision|01/01/1972|414250N|0714513W|41.7139882|-71.7536803|||0.0|0.0
 1218239|Briggs Pond|Lake|Rhode Island|44|Kent|003|Oneco|05/21/1976|05/18/2018|Official|Board Decision|01/01/1930|414304N|0714602W|41.7177141|-71.7671187|||0.0|0.0
-1218240|Barbs Hill|Summit|Rhode Island|44|Providence|007|Oneco|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414336N|0714614W|41.7267574|-71.7706243|||0.0|0.0
+1218240|Barbs Hill|Summit|Rhode Island|44|Providence|007|Oneco|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414336N|0714614W|41.7267574|-71.7706243|||0.0|0.0
 1218241|Moosup Valley|Populated Place|Rhode Island|44|Providence|007|Oneco|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|414413N|0714538W|41.7370437|-71.760625|||0.0|0.0
 1218242|West Meadow Brook|Stream|Rhode Island|44|Providence|007|Oneco|05/21/1976||Official|Board Decision|01/01/1930|414444N|0714502W|41.7456549|-71.7506248|414629N|0714432W|41.7748214|-71.7422912
-1218244|Penny Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413743N|0714455W|41.6287019|-71.7486792|||0.0|0.0
-1218245|Bald Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413835N|0714238W|41.6431466|-71.7106222|||0.0|0.0
+1218244|Penny Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413743N|0714455W|41.6287019|-71.7486792|||0.0|0.0
+1218245|Bald Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413835N|0714238W|41.6431466|-71.7106222|||0.0|0.0
 1218246|Cedar Swamp|Swamp|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|08/03/2022|Official|Board Decision|01/01/1930|413814N|0714024W|41.6371885|-71.6732165|||0.0|0.0
 1218247|Fry Pond|Lake|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|413818N|0714015W|41.6384503|-71.670767|||0.0|0.0
 1218248|Raccoon Brook|Stream|Rhode Island|44|Washington|009|Coventry Center|05/21/1976||Official|Board Decision|01/01/1930|413756N|0713849W|41.6323221|-71.6470096|413623N|0713958W|41.6064888|-71.6661769
@@ -794,47 +794,47 @@
 1218250|Nooseneck|Populated Place|Rhode Island|44|Kent|003|Hope Valley|05/21/1976|06/07/2022|Official|Board Decision|01/01/1972|413715N|0713808W|41.6209333|-71.6356202|||0.0|0.0
 1218251|Bear Swamp|Swamp|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|08/02/2022|Official|Board Decision|01/01/1930|413941N|0713734W|41.6612636|-71.6259983|||0.0|0.0
 1218252|Fish Hill|Swamp|Rhode Island|44|Kent|003|Coventry Center|05/21/1976||Official|Board Decision|01/01/1930|413908N|0713821W|41.6523221|-71.6392316|||0.0|0.0
-1218253|Weaver Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413935N|0713951W|41.65968|-71.6640781|||0.0|0.0
-1218254|Hammitt Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414004N|0714056W|41.667901|-71.6820925|||0.0|0.0
+1218253|Weaver Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413935N|0713951W|41.65968|-71.6640781|||0.0|0.0
+1218254|Hammitt Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414004N|0714056W|41.667901|-71.6820925|||0.0|0.0
 1218255|Carr Pond|Lake|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414006N|0714115W|41.668387|-71.6873845|||0.0|0.0
 1218256|Great Cedar Swamp|Swamp|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|04/03/2023|Official|Board Decision|01/01/1930|413940N|0714308W|41.6611082|-71.7188466|||0.0|0.0
 1218257|Great Grass Pond|Lake|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|05/18/2018|Official|Board Decision|01/01/1930|413936N|0714324W|41.6598878|-71.7233759|||0.0|0.0
 1218258|Whitford Pond|Reservoir|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|10/10/2024|Official|Board Decision|01/01/1930|413958N|0714330W|41.666196|-71.72508|||0.0|0.0
 1218259|Little Grass Pond|Lake|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|05/18/2018|Official|Board Decision|01/01/1930|413954N|0714409W|41.6651202|-71.7359046|||0.0|0.0
 1218260|Koszela Pond|Lake|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|05/18/2018|Official|Board Decision|01/01/1930|414115N|0714158W|41.6873851|-71.6994601|||0.0|0.0
-1218262|Weeks Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414053N|0714128W|41.68148|-71.6911772|||0.0|0.0
+1218262|Weeks Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414053N|0714128W|41.68148|-71.6911772|||0.0|0.0
 1218263|Quidnick Reservoir|Reservoir|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414047N|0714043W|41.6798021|-71.6785372|||0.0|0.0
-1218265|Harkney Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414040N|0713856W|41.6778851|-71.6489308|||0.0|0.0
+1218265|Harkney Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414040N|0713856W|41.6778851|-71.6489309|||0.0|0.0
 1218266|Stump Pond|Reservoir|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|04/27/2015|Official|Board Decision|01/01/1978|414135N|0713833W|41.6931271|-71.642536|||0.0|0.0
-1218267|Rock Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414050N|0713743W|41.6806631|-71.6285236|||0.0|0.0
+1218267|Rock Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414050N|0713743W|41.6806631|-71.6285236|||0.0|0.0
 1218268|Boyd Brook|Stream|Rhode Island|44|Kent|003|Coventry Center|05/21/1976||Official|Board Decision|01/01/1930|414246N|0713754W|41.7128777|-71.6317315|414454N|0713725W|41.7484331|-71.6236759
 1218269|Quidnick Brook|Stream|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|11/05/2019|Official|Board Decision|02/05/1930|414123N|0713858W|41.689822|-71.6495099|414129N|0714055W|41.6913889|-71.6819444
 1218271|Foster Ledge|Bench|Rhode Island|44|Kent|003|Coventry Center|05/21/1976||Official|Board Decision|01/01/1930|414155N|0713917W|41.6987109|-71.6547879|||0.0|0.0
-1218272|Scott Hollow|Valley|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|12/17/2016|Official|Board Decision|01/01/1930|414206N|0714046W|41.7017309|-71.6795643|414218N|0714116W|41.7051021|-71.6878787
-1218273|Waterman Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1978|414250N|0714258W|41.7139756|-71.7162409|||0.0|0.0
+1218272|Scott Hollow|Valley|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414206N|0714046W|41.7017309|-71.6795643|414218N|0714116W|41.7051021|-71.6878788
+1218273|Waterman Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1978|414250N|0714258W|41.7139756|-71.7162409|||0.0|0.0
 1218274|Waterman Pond|Lake|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|05/18/2018|Official|Board Decision|01/01/1930|414254N|0714346W|41.715054|-71.7294237|||0.0|0.0
 1218275|Warwick Brook|Stream|Rhode Island|44|Kent|003|Coventry Center|05/21/1976||Official|Board Decision|01/01/1930|414240N|0714351W|41.7112105|-71.7309018|414155N|0714440W|41.6986111|-71.7444444
 1218276|Porters Pond|Lake|Rhode Island|44|Providence|007|Coventry Center|05/21/1976|03/06/2021|Official|Board Decision|01/01/1930|414403N|0714339W|41.734215|-71.7275039|||0.0|0.0
 1218277|Cranberry Hill|Summit|Rhode Island|44|Providence|007|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414356N|0714307W|41.7322219|-71.7186082|||0.0|0.0
-1218279|Bowen Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414258N|0714232W|41.7160099|-71.7087685|||0.0|0.0
+1218279|Bowen Hill|Summit|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414258N|0714232W|41.7160099|-71.7087685|||0.0|0.0
 1218280|Sawmill Brook|Stream|Rhode Island|44|Kent|003|Coventry Center|05/21/1976|03/14/2020|Official|Board Decision|03/12/2020|414316N|0714205W|41.7212106|-71.7014562|414306N|0714247W|41.7183333|-71.7130556
-1218281|Biscuit Hill|Summit|Rhode Island|44|Providence|007|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414358N|0714148W|41.7328904|-71.696645|||0.0|0.0
+1218281|Biscuit Hill|Summit|Rhode Island|44|Providence|007|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414358N|0714148W|41.7328904|-71.696645|||0.0|0.0
 1218282|Turkey Meadow Brook|Stream|Rhode Island|44|Providence|007|Coventry Center|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|414340N|0714232W|41.7278773|-71.7089565|414442N|0714246W|41.745|-71.7127778
 1218283|Pine Swamp Brook|Stream|Rhode Island|44|Providence|007|Coventry Center|05/21/1976||Official|Board Decision|01/01/1930|414315N|0714104W|41.7209329|-71.6845112|414427N|0714111W|41.7408333|-71.6863889
 1218284|McCuster Brook|Stream|Rhode Island|44|Kent|003|Coventry Center|05/21/1976||Official|Board Decision|01/01/1930|414256N|0714019W|41.7156553|-71.6720108|414249N|0714201W|41.7136111|-71.7002778
 1218285|Whaley Brook|Stream|Rhode Island|44|Providence|007|Coventry Center|05/21/1976||Official|Board Decision|01/01/1930|414259N|0713945W|41.7164886|-71.662566|414356N|0714020W|41.7322222|-71.6722222
-1218286|Nipmuc Hill|Summit|Rhode Island|44|Providence|007|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414354N|0713929W|41.7316938|-71.6581387|||0.0|0.0
+1218286|Nipmuc Hill|Summit|Rhode Island|44|Providence|007|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414354N|0713929W|41.7316938|-71.6581387|||0.0|0.0
 1218287|Pierce Brook|Stream|Rhode Island|44|Providence|007|Coventry Center|05/21/1976||Official|Board Decision|01/01/1930|414258N|0713842W|41.7162109|-71.6450654|414452N|0713840W|41.7477778|-71.6444444
-1218288|Mount Misery|Summit|Rhode Island|44|Providence|007|Coventry Center|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414450N|0713816W|41.7472373|-71.6376955|||0.0|0.0
+1218288|Mount Misery|Summit|Rhode Island|44|Providence|007|Coventry Center|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414450N|0713816W|41.7472373|-71.6376955|||0.0|0.0
 1218289|Carr River|Stream|Rhode Island|44|Kent|003|Crompton|05/21/1976||Official|Board Decision|01/01/1930|413833N|0713641W|41.6426001|-71.6114527|413749N|0713332W|41.6302778|-71.5588889
 1218290|Capwell Mill Pond|Reservoir|Rhode Island|44|Kent|003|Crompton|05/21/1976|02/16/2010||||413835N|0713626W|41.6431558|-71.607286|||0.0|0.0
 1218291|Mud Bottom Brook|Stream|Rhode Island|44|Kent|003|Crompton|05/21/1976||Official|Board Decision|01/01/1930|413837N|0713554W|41.6437113|-71.5983968|413753N|0713530W|41.6313889|-71.5916667
 1218292|Sweet Pond|Reservoir|Rhode Island|44|Kent|003|Crompton|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|413736N|0713552W|41.626637|-71.5978127|||0.0|0.0
 1218293|Tarbox Pond|Reservoir|Rhode Island|44|Kent|003|Crompton|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|413807N|0713408W|41.6351658|-71.5689766|||0.0|0.0
 1218294|Carr Pond|Reservoir|Rhode Island|44|Kent|003|Crompton|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|413809N|0713321W|41.6358313|-71.5559153|||0.0|0.0
-1218295|Andrews Hill|Summit|Rhode Island|44|Kent|003|Crompton|08/27/2002|01/25/2021|Official|Board Decision|01/01/1930|413933N|0713118W|41.6592588|-71.5217267|||0.0|0.0
+1218295|Andrews Hill|Summit|Rhode Island|44|Kent|003|Crompton|08/27/2002|08/14/2026|Official|Board Decision|01/01/1930|413933N|0713118W|41.6592588|-71.5217267|||0.0|0.0
 1218296|Phelps Pond|Lake|Rhode Island|44|Kent|003|Crompton|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|413923N|0713314W|41.656287|-71.5538429|||0.0|0.0
-1218299|Hungry Hill|Summit|Rhode Island|44|Kent|003|Crompton|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413922N|0713647W|41.6562027|-71.6131188|||0.0|0.0
+1218299|Hungry Hill|Summit|Rhode Island|44|Kent|003|Crompton|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413922N|0713647W|41.6562027|-71.6131188|||0.0|0.0
 1218300|Mawney Brook|Stream|Rhode Island|44|Kent|003|Crompton|05/21/1976||Official|Board Decision|01/01/1930|413741N|0713113W|41.6281563|-71.5203383|413928N|0713157W|41.6577778|-71.5325
 1218301|Reynolds Pond|Reservoir|Rhode Island|44|Kent|003|Crompton|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|413928N|0713717W|41.6577313|-71.6212708|||0.0|0.0
 1218302|Bear Brook|Stream|Rhode Island|44|Kent|003|Crompton|05/21/1976||Official|Board Decision|01/01/1930|413948N|0713714W|41.6634333|-71.6206198|414041N|0713821W|41.6781555|-71.6392317
@@ -852,7 +852,7 @@
 1218314|Centerville|Populated Place|Rhode Island|44|Kent|003|Crompton|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|414147N|0713121W|41.6964894|-71.5225609|||0.0|0.0
 1218315|Arctic|Populated Place|Rhode Island|44|Kent|003|Crompton|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|414211N|0713142W|41.703156|-71.5283945|||0.0|0.0
 1218316|Matteson Pond|Lake|Rhode Island|44|Kent|003|Crompton|05/21/1976|05/17/2018|Official|Board Decision|01/01/1972|414134N|0713154W|41.692803|-71.5315296|||0.0|0.0
-1218317|Saw Mill Hill|Summit|Rhode Island|44|Kent|003|Crompton|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414113N|0713246W|41.6870363|-71.5461721|||0.0|0.0
+1218317|Saw Mill Hill|Summit|Rhode Island|44|Kent|003|Crompton|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414113N|0713246W|41.6870363|-71.5461721|||0.0|0.0
 1218318|Anthony|Populated Place|Rhode Island|44|Kent|003|Crompton|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|414142N|0713257W|41.6951003|-71.5492285|||0.0|0.0
 1218319|Middle Dam Pond|Reservoir|Rhode Island|44|Kent|003|Crompton|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414206N|0713313W|41.7017949|-71.5536817|||0.0|0.0
 1218320|Washington|Populated Place|Rhode Island|44|Kent|003|Crompton|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|414118N|0713400W|41.6884336|-71.5667291|||0.0|0.0
@@ -863,7 +863,7 @@
 1218325|Burlingame Pond|Reservoir|Rhode Island|44|Kent|003|Crompton|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414334N|0713418W|41.7260768|-71.5717185|||0.0|0.0
 1218326|Burlingame Brook|Stream|Rhode Island|44|Kent|003|Crompton|05/21/1976||Official|Board Decision|01/01/1930|414352N|0713356W|41.7312112|-71.5656181|414316N|0713412W|41.7211111|-71.57
 1218327|Upper Dam Pond|Reservoir|Rhode Island|44|Kent|003|Crompton|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414223N|0713310W|41.7062523|-71.5528557|||0.0|0.0
-1218328|Boston Hill|Summit|Rhode Island|44|Kent|003|Crompton|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414216N|0713255W|41.7045096|-71.5485447|||0.0|0.0
+1218328|Boston Hill|Summit|Rhode Island|44|Kent|003|Crompton|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414216N|0713255W|41.7045096|-71.5485447|||0.0|0.0
 1218329|Black Rock Reservoir|Reservoir|Rhode Island|44|Kent|003|Crompton|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414308N|0713318W|41.7188663|-71.5549|||0.0|0.0
 1218330|Black Rock Brook|Stream|Rhode Island|44|Kent|003|Crompton|05/21/1976||Official|Board Decision|01/01/1930|414327N|0713214W|41.724267|-71.5372838|414312N|0713315W|41.72|-71.5541667
 1218331|Fones Pond|Lake|Rhode Island|44|Kent|003|Crompton|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414258N|0713223W|41.7160588|-71.539843|||0.0|0.0
@@ -971,9 +971,9 @@
 1218434|Sand Pond|Lake|Rhode Island|44|Kent|003|East Greenwich|05/21/1976|05/17/2018|Official|Board Decision|01/01/1959|414443N|0712529W|41.7453663|-71.4246064|||0.0|0.0
 1218436|Lincoln Park|Populated Place|Rhode Island|44|Kent|003|East Greenwich|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|414415N|0712602W|41.7376008|-71.4339458|||0.0|0.0
 1218437|Three Ponds Brook|Stream|Rhode Island|44|Kent|003|East Greenwich|05/21/1976||Official|Board Decision|01/01/1930|414425N|0712643W|41.7403785|-71.4453353|414309N|0712658W|41.7191667|-71.4494444
-1218438|Slate Hill|Summit|Rhode Island|44|Providence|007|East Greenwich|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414457N|0712806W|41.7492523|-71.4683588|||0.0|0.0
+1218438|Slate Hill|Summit|Rhode Island|44|Providence|007|East Greenwich|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414457N|0712806W|41.7492523|-71.4683588|||0.0|0.0
 1218439|Pine Hill Point|Cape|Rhode Island|44|Newport|005|Bristol|05/21/1976||Official|Board Decision|01/01/1930|413754N|0712050W|41.6317683|-71.3472748|||0.0|0.0
-1218440|Pine Hill|Summit|Rhode Island|44|Newport|005|Bristol|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413800N|0712034W|41.633385|-71.3428909|||0.0|0.0
+1218440|Pine Hill|Summit|Rhode Island|44|Newport|005|Bristol|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413800N|0712034W|41.633385|-71.3428909|||0.0|0.0
 1218441|Jenny Pond|Lake|Rhode Island|44|Newport|005|Bristol|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|413754N|0712012W|41.6317087|-71.336771|||0.0|0.0
 1218442|Nag Pond|Lake|Rhode Island|44|Newport|005|Bristol|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|413743N|0711912W|41.6286316|-71.3200153|||0.0|0.0
 1218443|Northeast Point|Cape|Rhode Island|44|Newport|005|Bristol|05/21/1976|08/26/2011|Official|Board Decision|01/01/1930|413751N|0711901W|41.6309351|-71.3169955|||0.0|0.0
@@ -982,7 +982,7 @@
 1218446|Musselbed Shoals|Bar|Rhode Island|44|Newport|005|Bristol|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|413807N|0711530W|41.6353799|-71.2583816|||0.0|0.0
 1218447|Bristol Ferry|Populated Place|Rhode Island|44|Newport|005|Bristol|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|413757N|0711513W|41.6326021|-71.2536592|||0.0|0.0
 1218448|Ferry Cliff|Cliff|Rhode Island|44|Bristol|001|Bristol|05/21/1976||Official|Board Decision|01/01/1930|413851N|0711529W|41.6476021|-71.2581038|||0.0|0.0
-1218449|Ferry Hill|Summit|Rhode Island|44|Bristol|001|Bristol|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413850N|0711550W|41.6473525|-71.2637697|||0.0|0.0
+1218449|Ferry Hill|Summit|Rhode Island|44|Bristol|001|Bristol|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413850N|0711550W|41.6473525|-71.2637697|||0.0|0.0
 1218450|Bristol Point|Cape|Rhode Island|44|Bristol|001|Bristol|05/21/1976||Official|Board Decision|01/01/1930|413835N|0711543W|41.6431576|-71.2619929|||0.0|0.0
 1218451|Hog Island|Island|Rhode Island|44|Newport|005|Bristol|05/21/1976||Official|Board Decision|01/01/1930|413838N|0711648W|41.6439908|-71.2800493|||0.0|0.0
 1218452|Castle Island|Island|Rhode Island|44|Bristol|001|Bristol|05/21/1976||Official|Board Decision|01/01/1972|413913N|0711710W|41.653713|-71.2861607|||0.0|0.0
@@ -1007,8 +1007,8 @@
 1218471|Walker Cove|Bay|Rhode Island|44|Bristol|001|Bristol|05/21/1976||Official|Board Decision|01/01/1930|413934N|0711606W|41.6595464|-71.2683821|||0.0|0.0
 1218472|Walker Creek|Stream|Rhode Island|44|Bristol|001|Bristol|05/21/1976||Official|Board Decision|01/01/1930|413939N|0711610W|41.6609352|-71.2694932|414020N|0711602W|41.6722222|-71.2672222
 1218473|Bristol Neck|Cape|Rhode Island|44|Bristol|001|Bristol|05/21/1976|08/05/2011|Official|Board Decision|01/01/1930|413939N|0711535W|41.6609353|-71.2597705|||0.0|0.0
-1218474|Fox Hill|Summit|Rhode Island|44|Bristol|001|Bristol|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414005N|0711535W|41.6679674|-71.25964|||0.0|0.0
-1218475|Juniper Hill|Summit|Rhode Island|44|Bristol|001|Bristol|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414051N|0711538W|41.6809267|-71.2606033|||0.0|0.0
+1218474|Fox Hill|Summit|Rhode Island|44|Bristol|001|Bristol|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414005N|0711535W|41.6679674|-71.25964|||0.0|0.0
+1218475|Juniper Hill|Summit|Rhode Island|44|Bristol|001|Bristol|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414051N|0711538W|41.6809267|-71.2606033|||0.0|0.0
 1218476|Silver Creek|Stream|Rhode Island|44|Bristol|001|Bristol|05/21/1976||Official|Board Decision|01/01/1930|414036N|0711645W|41.6767685|-71.2792159|414149N|0711609W|41.6969444|-71.2691667
 1218477|Mill Pond|Lake|Rhode Island|44|Bristol|001|Bristol|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414055N|0711657W|41.6820187|-71.2825998|||0.0|0.0
 1218478|Fort Hill|Summit|Rhode Island|44|Bristol|001|Bristol|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414103N|0711647W|41.68426|-71.2797709|||0.0|0.0
@@ -1098,32 +1098,32 @@
 1218567|Shippee Sawmill Pond|Lake|Rhode Island|44|Providence|007|East Killingly|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415005N|0714506W|41.8346521|-71.7517582|||0.0|0.0
 1218568|Huntington Brook|Stream|Rhode Island|44|Providence|007|East Killingly|05/21/1976||Official|Board Decision|01/01/1930|415019N|0714524W|41.8387099|-71.756736|415006N|0714612W|41.835|-71.77
 1218569|Balm of Gilead Swamp|Swamp|Rhode Island|44|Providence|007|East Killingly|05/21/1976|08/02/2022|Official|Board Decision|01/01/1930|415016N|0714636W|41.8377399|-71.7767212|||0.0|0.0
-1218570|Mount Hygeia|Summit|Rhode Island|44|Providence|007|East Killingly|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415107N|0714540W|41.8519866|-71.760989|||0.0|0.0
+1218570|Mount Hygeia|Summit|Rhode Island|44|Providence|007|East Killingly|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415107N|0714540W|41.8519866|-71.760989|||0.0|0.0
 1218572|Mowry Meadow|Swamp|Rhode Island|44|Providence|007|East Killingly|05/21/1976|04/03/2023|Official|Board Decision|01/01/1930|415208N|0714701W|41.8689627|-71.7836483|||0.0|0.0
-1218573|Howard Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414537N|0714259W|41.7603687|-71.7164561|||0.0|0.0
-1218574|Big Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414533N|0714030W|41.7592681|-71.6750026|||0.0|0.0
+1218573|Howard Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414537N|0714259W|41.7603687|-71.7164561|||0.0|0.0
+1218574|Big Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414533N|0714030W|41.7592681|-71.6750026|||0.0|0.0
 1218575|Potterville Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976||Official|Board Decision|01/01/1930|414519N|0713927W|41.7553775|-71.657566|414420N|0714019W|41.7389885|-71.6720108
-1218576|Field Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414608N|0713901W|41.76898|-71.6503427|||0.0|0.0
+1218576|Field Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414608N|0713901W|41.76898|-71.6503427|||0.0|0.0
 1218577|Wilbur Hollow Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976||Official|Board Decision|01/01/1930|414610N|0713749W|41.7695441|-71.6303427|414518N|0714029W|41.755|-71.6747222
 1218578|Pontiac|Populated Place|Rhode Island|44|Kent|003|East Greenwich|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|414352N|0712843W|41.7312117|-71.4786703|||0.0|0.0
 1218579|Bear Tree Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976||Official|Board Decision|01/01/1930|414656N|0714024W|41.7823216|-71.6733999|414645N|0714146W|41.7791667|-71.6961111
 1218580|Clayville|Populated Place|Rhode Island|44|Providence|007|Clayville|11/01/2023|11/01/2023|Official|Board Decision|01/01/1930|414640N|0714032W|41.7778772|-71.6756221|||0.0|0.0
 1218581|Hemlock Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976||Official|Board Decision|01/01/1930|414726N|0714058W|41.7906549|-71.6828446|414627N|0714355W|41.7741667|-71.7319444
 1218582|Foster Center|Populated Place|Rhode Island|44|Providence|007|Clayville|05/21/1976|06/24/2010|Official|Board Decision|01/01/1930|414706N|0714310W|41.7850992|-71.7195126|||0.0|0.0
-1218583|Bennett Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414642N|0714430W|41.778266|-71.741555|||0.0|0.0
+1218583|Bennett Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414642N|0714430W|41.778266|-71.741555|||0.0|0.0
 1218584|Spear Pond|Lake|Rhode Island|44|Providence|007|Clayville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414812N|0714348W|41.803442|-71.7300115|||0.0|0.0
 1218585|Paine Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976||Official|Board Decision|01/01/1930|414817N|0714327W|41.8048213|-71.724235|414838N|0714541W|41.8106545|-71.7614583
 1218586|Barden Reservoir|Reservoir|Rhode Island|44|Providence|007|Clayville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414749N|0714116W|41.7969995|-71.6876462|||0.0|0.0
 1218587|Ponaganset River|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976||Official|Board Decision|01/01/1930|414736N|0714004W|41.7934327|-71.6678441|415205N|0714437W|41.8680556|-71.7436111
 1218589|Cork Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976||Official|Board Decision|01/01/1930|414732N|0713842W|41.7923217|-71.6450656|414923N|0713914W|41.8230556|-71.6538889
-1218590|Round Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414925N|0714058W|41.8236945|-71.682888|||0.0|0.0
+1218590|Round Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414925N|0714058W|41.8236945|-71.682888|||0.0|0.0
 1218591|Dolly Cole Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976||Official|Board Decision|01/01/1930|414857N|0714159W|41.8159324|-71.6997897|415140N|0714130W|41.8611111|-71.6916667
 1218592|South Foster|Populated Place|Rhode Island|44|Providence|007|Clayville|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|414922N|0714213W|41.8228769|-71.7036788|||0.0|0.0
 1218593|Hopkins Mills Pond|Reservoir|Rhode Island|44|Providence|007|Clayville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414931N|0714236W|41.8253601|-71.7099464|||0.0|0.0
 1218595|Shippee Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|415005N|0714406W|41.8348211|-71.7350688|415118N|0714559W|41.8550987|-71.7664584
-1218596|Oak Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415037N|0714254W|41.8437014|-71.7150673|||0.0|0.0
-1218597|Witch Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415034N|0714224W|41.8427983|-71.7065644|||0.0|0.0
-1218598|Chopmist Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415027N|0714012W|41.8409619|-71.6700872|||0.0|0.0
+1218596|Oak Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415037N|0714254W|41.8437015|-71.7150673|||0.0|0.0
+1218597|Witch Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415034N|0714224W|41.8427983|-71.7065644|||0.0|0.0
+1218598|Chopmist Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415027N|0714012W|41.8409619|-71.6700872|||0.0|0.0
 1218599|Killy Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|415105N|0714318W|41.8514878|-71.7217349|415242N|0714358W|41.878432|-71.7328464
 1218600|Cherry Valley Pond|Reservoir|Rhode Island|44|Providence|007|Clayville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415225N|0714017W|41.8736456|-71.6712873|||0.0|0.0
 1218601|Schwindel Swamp|Swamp|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/02/2022|Official|Board Decision|01/01/1930|415213N|0714106W|41.8703614|-71.6851277|||0.0|0.0
@@ -1132,10 +1132,10 @@
 1218604|Stone Dam Pond|Reservoir|Rhode Island|44|Providence|007|Clayville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415156N|0714157W|41.8656567|-71.699067|||0.0|0.0
 1218605|Allan Richard Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976||Official|Board Decision|01/01/1930|415127N|0714309W|41.8575988|-71.7192348|415216N|0714344W|41.8711111|-71.7288889
 1218606|Hannah Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976||Official|Board Decision|01/01/1972|415105N|0714318W|41.8514878|-71.7217349|415240N|0714318W|41.8778765|-71.7217349
-1218607|Pray Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415122N|0714419W|41.8562013|-71.7386792|||0.0|0.0
+1218607|Pray Hill|Summit|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415122N|0714419W|41.8562013|-71.7386792|||0.0|0.0
 1218608|King Pond|Lake|Rhode Island|44|Providence|007|Clayville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414620N|0713938W|41.772318|-71.6605335|||0.0|0.0
 1218609|Swamp Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976||Official|Board Decision|01/01/1930|414739N|0714004W|41.7942661|-71.6678441|414914N|0714042W|41.8205556|-71.6783333
-1218610|Tunk Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414522N|0713721W|41.7562024|-71.622564|||0.0|0.0
+1218610|Tunk Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414522N|0713721W|41.7562024|-71.622564|||0.0|0.0
 1218611|Indian Rock|Pillar|Rhode Island|44|Providence|007|North Scituate|05/21/1976||Official|Board Decision|01/01/1930|414504N|0713544W|41.751211|-71.5956193|||0.0|0.0
 1218613|John L Curran Upper Reservoir|Reservoir|Rhode Island|44|Providence|007|North Scituate|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414509N|0713257W|41.7526076|-71.5490536|||0.0|0.0
 1218614|Applehouse Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414700N|0713029W|41.7834249|-71.5081155|||0.0|0.0
@@ -1156,7 +1156,7 @@
 1218630|Suckatunkanuc Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414852N|0713021W|41.814396|-71.5057896|||0.0|0.0
 1218631|Sutamachute Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414825N|0713051W|41.8070283|-71.5141887|||0.0|0.0
 1218632|Almy Reservoir|Reservoir|Rhode Island|44|Providence|007|North Scituate|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414902N|0713120W|41.8170913|-71.5221073|||0.0|0.0
-1218633|Round Rocks|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414836N|0713130W|41.8099675|-71.5249736|||0.0|0.0
+1218633|Round Rocks|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414836N|0713130W|41.8099675|-71.5249736|||0.0|0.0
 1218634|Cedar Swamp Brook|Stream|Rhode Island|44|Providence|007|North Scituate|05/21/1976||Official|Board Decision|01/01/1930|414810N|0713139W|41.8028776|-71.5275615|414842N|0713301W|41.8116667|-71.5502778
 1218635|Duck Pond|Reservoir|Rhode Island|44|Providence|007|North Scituate|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414835N|0713350W|41.8097029|-71.5639245|||0.0|0.0
 1218636|Madison Pond|Lake|Rhode Island|44|Providence|007|North Scituate|05/21/1976|05/17/2018|Official|Board Decision|01/01/1972|414837N|0713410W|41.8101707|-71.5694875|||0.0|0.0
@@ -1165,14 +1165,14 @@
 1218639|Dexter Pond|Lake|Rhode Island|44|Providence|007|North Scituate|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414949N|0713628W|41.8301767|-71.60779|||0.0|0.0
 1218640|Brandy Brook|Stream|Rhode Island|44|Providence|007|North Scituate|05/21/1976||Official|Board Decision|01/01/1930|414909N|0713511W|41.8192662|-71.5864524|414837N|0713423W|41.8102778|-71.5730556
 1218641|Pine Swamp|Swamp|Rhode Island|44|Providence|007|North Scituate|05/21/1976|08/03/2022|Official|Board Decision|01/01/1930|414921N|0713357W|41.8224261|-71.5659571|||0.0|0.0
-1218642|Pine Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414915N|0713315W|41.8209243|-71.5542284|||0.0|0.0
+1218642|Pine Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414915N|0713315W|41.8209244|-71.5542284|||0.0|0.0
 1218643|Bishop Heights|Populated Place|Rhode Island|44|Providence|007|North Scituate|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|414935N|0713327W|41.8264884|-71.5575626|||0.0|0.0
 1218645|Pocasset Pond|Lake|Rhode Island|44|Providence|007|North Scituate|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414935N|0713025W|41.8264602|-71.5068348|||0.0|0.0
 1218647|North Scituate|Populated Place|Rhode Island|44|Providence|007|North Scituate|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|414954N|0713514W|41.8317661|-71.5872858|||0.0|0.0
-1218648|Secesakut Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415011N|0713019W|41.8364739|-71.5054022|||0.0|0.0
+1218648|Secesakut Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415011N|0713019W|41.8364739|-71.5054022|||0.0|0.0
 1218649|Duck Ponds|Lake|Rhode Island|44|Providence|007|North Scituate|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415025N|0713101W|41.8401735|-71.5170237|||0.0|0.0
-1218650|Snake Den|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415050N|0713131W|41.8473131|-71.5253385|||0.0|0.0
-1218651|Sickkibunkiaut Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415055N|0713328W|41.8487019|-71.5578397|||0.0|0.0
+1218650|Snake Den|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415050N|0713131W|41.8473131|-71.5253385|||0.0|0.0
+1218651|Sickkibunkiaut Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415055N|0713328W|41.8487019|-71.5578397|||0.0|0.0
 1218652|Kimball Reservoir|Reservoir|Rhode Island|44|Providence|007|North Scituate|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415013N|0713347W|41.8370574|-71.5631028|||0.0|0.0
 1218653|Moswansicut Pond|Lake|Rhode Island|44|Providence|007|North Scituate|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415038N|0713434W|41.8438256|-71.5761494|||0.0|0.0
 1218654|Peeptoad Brook|Stream|Rhode Island|44|Providence|007|North Scituate|05/21/1976||Official|Board Decision|01/01/1930|415048N|0713617W|41.8467659|-71.6047865|415345N|0713819W|41.8959321|-71.6386766
@@ -1180,15 +1180,15 @@
 1218656|Rush Brook|Stream|Rhode Island|44|Providence|007|North Scituate|05/21/1976||Official|Board Decision|01/01/1930|415021N|0713636W|41.839266|-71.6100644|415151N|0713945W|41.8642657|-71.6625663
 1218657|Mosquitohawk Brook|Stream|Rhode Island|44|Providence|007|Chepachet|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|415325N|0713913W|41.8903766|-71.6536771|415324N|0713915W|41.89|-71.6541667
 1218658|Peeptoad Pond|Reservoir|Rhode Island|44|Providence|007|North Scituate|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415115N|0713622W|41.8540287|-71.6060454|||0.0|0.0
-1218659|Cat Rocks|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415119N|0713109W|41.855379|-71.5190296|||0.0|0.0
-1218660|Tracy Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415139N|0713119W|41.8609241|-71.5220052|||0.0|0.0
+1218659|Cat Rocks|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415119N|0713109W|41.855379|-71.5190296|||0.0|0.0
+1218660|Tracy Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415139N|0713119W|41.8609241|-71.5220052|||0.0|0.0
 1218661|Hawkins Pond|Lake|Rhode Island|44|Providence|007|North Scituate|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415139N|0713244W|41.8608538|-71.5455326|||0.0|0.0
-1218662|Snake Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415157N|0713458W|41.865806|-71.5828191|||0.0|0.0
+1218662|Snake Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415157N|0713458W|41.865806|-71.5828191|||0.0|0.0
 1218663|Waldron Corners|Populated Place|Rhode Island|44|Providence|007|North Scituate|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415226N|0713610W|41.873988|-71.602842|||0.0|0.0
 1218664|Winsor Brook|Stream|Rhode Island|44|Providence|007|Clayville|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|414948N|0714306W|41.830099|-71.7184015|415105N|0714320W|41.8513889|-71.7222222
 1218665|Greenville|Populated Place|Rhode Island|44|Providence|007|North Scituate|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415216N|0713307W|41.8712103|-71.5520069|||0.0|0.0
 1218666|Slack Reservoir|Reservoir|Rhode Island|44|Providence|007|North Scituate|05/21/1976|04/06/2023|Official|Board Decision|01/01/1930|415140N|0713312W|41.8612238|-71.5532533|||0.0|0.0
-1218668|Bare Rock|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1972|415201N|0713024W|41.8670352|-71.5067269|||0.0|0.0
+1218668|Bare Rock|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|08/14/2026|Official|Board Decision|01/01/1972|415201N|0713024W|41.8670352|-71.5067269|||0.0|0.0
 1218669|Sebille Pond|Lake|Rhode Island|44|Providence|007|North Scituate|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415218N|0713047W|41.8717108|-71.5129977|||0.0|0.0
 1218670|Soakhide Brook|Stream|Rhode Island|44|Providence|007|North Scituate|05/21/1976||Official|Board Decision|01/01/1930|414955N|0713719W|41.8320437|-71.6220092|414911N|0713742W|41.8198216|-71.6283983
 1218671|Rocky Hill|Summit|Rhode Island|44|Providence|007|North Scituate|05/21/1976|01/25/2021|Official|Board Decision|01/01/1972|415108N|0713655W|41.8521972|-71.6154026|||0.0|0.0
@@ -1251,7 +1251,7 @@
 1218731|Goose Point|Cape|Rhode Island|44|Providence|007|Providence|05/21/1976||Official|Board Decision|01/01/1930|415030N|0712240W|41.8417669|-71.3778329|||0.0|0.0
 1218732|Seekonk River|Stream|Rhode Island|44|Providence|007|Providence|05/21/1976|08/26/2011|Official|Board Decision|02/05/1930|414850N|0712401W|41.8139892|-71.4003336|415358N|0712309W|41.8995441|-71.3858894
 1218733|Moshassuck River|Stream|Rhode Island|44|Providence|007|Providence|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|414935N|0712443W|41.8264891|-71.412001|415524N|0712715W|41.9234324|-71.4542257
-1218734|Bradley Hill|Summit|Rhode Island|44|Providence|007|Providence|05/21/1976|05/01/2018|Official|Board Decision|01/01/1930|415036N|0712607W|41.8434187|-71.4352287|||0.0|0.0
+1218734|Bradley Hill|Summit|Rhode Island|44|Providence|007|Providence|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415036N|0712607W|41.8434187|-71.4352287|||0.0|0.0
 1218735|Manton|Populated Place|Rhode Island|44|Providence|007|Providence|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415011N|0712806W|41.8364887|-71.4683925|||0.0|0.0
 1218736|Lymansville|Populated Place|Rhode Island|44|Providence|007|Providence|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415029N|0712821W|41.8414887|-71.4725594|||0.0|0.0
 1218737|Assapumpset Brook|Stream|Rhode Island|44|Providence|007|Providence|05/21/1976||Official|Board Decision|01/01/1930|415037N|0712847W|41.8437108|-71.479782|415126N|0713127W|41.8573216|-71.5242281
@@ -1260,7 +1260,7 @@
 1218741|Longview Reservoir|Reservoir|Rhode Island|44|Providence|007|Providence|05/21/1976||Official|Board Decision|01/01/1930|415143N|0712745W|41.862044|-71.4625591|||0.0|0.0
 1218742|Woodville|Populated Place|Rhode Island|44|Providence|007|Providence|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415144N|0712645W|41.8623219|-71.4458917|||0.0|0.0
 1218743|Canada Pond|Reservoir|Rhode Island|44|Providence|007|Providence|05/21/1976|04/27/2015|Official|Board Decision|01/01/1971|415135N|0712540W|41.8595874|-71.4277742|||0.0|0.0
-1218744|Windmill Hill|Summit|Rhode Island|44|Providence|007|Providence|05/21/1976|05/01/2018|Official|Board Decision|01/01/1930|415133N|0712504W|41.8591864|-71.4176602|||0.0|0.0
+1218744|Windmill Hill|Summit|Rhode Island|44|Providence|007|Providence|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415133N|0712504W|41.8591864|-71.4176602|||0.0|0.0
 1218745|Swan Point|Cape|Rhode Island|44|Providence|007|Providence|05/21/1976||Official|Board Decision|01/01/1930|415055N|0712236W|41.8487112|-71.3767218|||0.0|0.0
 1218746|Stony Point|Cape|Rhode Island|44|Providence|007|Providence|05/21/1976||Official|Board Decision|01/01/1930|415126N|0712244W|41.8573223|-71.3789442|||0.0|0.0
 1218747|Bensley Point|Cape|Rhode Island|44|Providence|007|Providence|05/21/1976||Official|Board Decision|01/01/1930|415146N|0712245W|41.8628778|-71.3792221|||0.0|0.0
@@ -1274,11 +1274,11 @@
 1218755|Bold Point|Cape|Rhode Island|44|Providence|007|Providence|05/21/1976||Official|Board Decision|01/01/1930|414856N|0712329W|41.815656|-71.3914443|||0.0|0.0
 1218756|Sabin Point|Cape|Rhode Island|44|Providence|007|East Providence|05/21/1976|08/26/2011|Official|Board Decision|03/06/1929|414555N|0712211W|41.7653787|-71.3697761|||0.0|0.0
 1218757|Bullock Neck|Cape|Rhode Island|44|Providence|007|East Providence|05/21/1976||Official|Board Decision|01/01/1930|414521N|0712138W|41.7559344|-71.3606089|||0.0|0.0
-1218758|Primrose Hill|Summit|Rhode Island|44|Bristol|001|East Providence|05/21/1976|01/25/2021|Official|Board Decision|01/01/1971|414535N|0711956W|41.7598148|-71.3322736|||0.0|0.0
+1218758|Primrose Hill|Summit|Rhode Island|44|Bristol|001|East Providence|05/21/1976|08/14/2026|Official|Board Decision|01/01/1971|414535N|0711956W|41.7598149|-71.3322736|||0.0|0.0
 1218759|The Tongue|Cape|Rhode Island|44|Bristol|001|East Providence|05/21/1976||Official|Board Decision|01/01/1930|414544N|0711847W|41.7623235|-71.3131066|||0.0|0.0
 1218760|Hundred Acre Cove|Bay|Rhode Island|44|Bristol|001|East Providence|05/21/1976||Official|Board Decision|01/01/1930|414545N|0711822W|41.7626013|-71.3061618|||0.0|0.0
 1218761|New Meadow Neck|Cape|Rhode Island|44|Bristol|001|East Providence|05/21/1976|08/26/2011|Official|Board Decision|01/01/1971|414540N|0711747W|41.7612125|-71.296439|||0.0|0.0
-1218762|Nockum Hill|Summit|Rhode Island|44|Bristol|001|East Providence|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414611N|0711846W|41.7698148|-71.3128283|||0.0|0.0
+1218762|Nockum Hill|Summit|Rhode Island|44|Bristol|001|East Providence|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414611N|0711846W|41.7698149|-71.3128283|||0.0|0.0
 1218763|Runnins River|Stream|Rhode Island|44|Providence|007|East Providence|05/21/1976|11/15/2018|Official|Board Decision|01/01/1971|414638N|0711923W|41.7773233|-71.3231073|415141N|0711838W|41.8612513|-71.3104534
 1218764|Kent Corner|Populated Place|Rhode Island|44|Providence|007|East Providence|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|414619N|0712104W|41.7720454|-71.3511642|||0.0|0.0
 1218765|Willett Pond|Reservoir|Rhode Island|44|Providence|007|East Providence|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414635N|0712122W|41.7765068|-71.3561101|||0.0|0.0
@@ -1314,7 +1314,7 @@
 1218796|Spring Lake|Lake|Rhode Island|44|Providence|007|Chepachet|05/21/1976|05/17/2018|Official|Board Decision|01/01/1971|415902N|0713945W|41.9839738|-71.6624418|||0.0|0.0
 1218797|Tucker Brook|Stream|Rhode Island|44|Providence|007|Chepachet|05/21/1976||Official|Board Decision|01/01/1930|415910N|0713732W|41.9862094|-71.6256207|420006N|0713751W|42.0017648|-71.6308987
 1218800|Garvy Ledges|Bench|Rhode Island|44|Providence|007|Chepachet|05/21/1976||Official|Board Decision|01/01/1930|415700N|0714203W|41.9500983|-71.700901|||0.0|0.0
-1218801|Steere Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415307N|0713657W|41.8852733|-71.6158852|||0.0|0.0
+1218801|Steere Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415307N|0713657W|41.8852733|-71.6158852|||0.0|0.0
 1218802|Cutler Brook|Stream|Rhode Island|44|Providence|007|Georgiaville|05/21/1976||Official|Board Decision|01/01/1930|415302N|0713547W|41.8839879|-71.5964529|415424N|0713654W|41.9066667|-71.615
 1218803|Oak Island|Island|Rhode Island|44|Providence|007|Georgiaville|05/21/1976||Official|Board Decision|01/01/1930|415242N|0713509W|41.8784324|-71.585897|||0.0|0.0
 1218804|Waterman Reservoir|Reservoir|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415239N|0713502W|41.877425|-71.5837994|||0.0|0.0
@@ -1324,14 +1324,14 @@
 1218808|Spragueville|Populated Place|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415326N|0713228W|41.8906547|-71.5411733|||0.0|0.0
 1218809|Mountaindale Reservoir|Reservoir|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|10/02/2024|Official|Board Decision|01/01/1930|415255N|0713211W|41.88203|-71.53638|||0.0|0.0
 1218810|Reaper Brook|Stream|Rhode Island|44|Providence|007|Georgiaville|05/21/1976||Official|Board Decision|01/01/1930|415243N|0713210W|41.8787103|-71.5361731|415146N|0713242W|41.8628771|-71.5450623
-1218811|Wolf Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415310N|0713139W|41.8860278|-71.527467|||0.0|0.0
+1218811|Wolf Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415310N|0713139W|41.8860278|-71.527467|||0.0|0.0
 1218812|Georgiaville|Populated Place|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415313N|0713030W|41.8870436|-71.5083944|||0.0|0.0
 1218813|Georgiaville Pond|Reservoir|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415339N|0713043W|41.8941558|-71.5118511|||0.0|0.0
 1218814|Capron Pond|Reservoir|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415413N|0713120W|41.9036335|-71.5223336|||0.0|0.0
 1218815|Stillwater Pond|Reservoir|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415430N|0713149W|41.9083872|-71.5303822|||0.0|0.0
-1218816|Wionkhiege Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415407N|0713327W|41.9020348|-71.5575621|||0.0|0.0
+1218816|Wionkhiege Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415407N|0713327W|41.9020348|-71.5575621|||0.0|0.0
 1218817|Shinscot Brook|Stream|Rhode Island|44|Providence|007|Georgiaville|05/21/1976||Official|Board Decision|01/01/1930|415340N|0713454W|41.8945434|-71.5817302|415447N|0713612W|41.9130556|-71.6033333
-1218818|Absalona Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415419N|0713719W|41.905368|-71.6220087|||0.0|0.0
+1218818|Absalona Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415419N|0713719W|41.905368|-71.6220087|||0.0|0.0
 1218819|Keech Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415504N|0713656W|41.9178679|-71.6156196|||0.0|0.0
 1218820|Latham Brook|Stream|Rhode Island|44|Providence|007|Georgiaville|05/21/1976||Official|Board Decision|01/01/1930|415452N|0713325W|41.9145433|-71.5570072|415539N|0713422W|41.9275|-71.5727778
 1218821|Stillwater River|Stream|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|415432N|0713237W|41.9089879|-71.5436734|415241N|0713438W|41.8780556|-71.5772222
@@ -1348,8 +1348,8 @@
 1218832|Whortleberry Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415802N|0713130W|41.9671461|-71.524955|||0.0|0.0
 1218833|Todds Pond|Reservoir|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415758N|0713223W|41.9660357|-71.5397295|||0.0|0.0
 1218834|Cat Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415731N|0713435W|41.9585539|-71.5762812|||0.0|0.0
-1218835|Black Plain Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415816N|0713427W|41.9712009|-71.5742294|||0.0|0.0
-1218836|Ridge Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415820N|0713522W|41.9722097|-71.5894207|||0.0|0.0
+1218835|Black Plain Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415816N|0713427W|41.9712009|-71.5742294|||0.0|0.0
+1218836|Ridge Hill|Summit|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415820N|0713522W|41.9722097|-71.5894207|||0.0|0.0
 1218837|Rankin Brook|Stream|Rhode Island|44|Washington|009|Georgiaville|05/21/1976||Official|Board Decision|01/01/1930|415747N|0713521W|41.9631541|-71.5892306|415635N|0713505W|41.9430556|-71.5847222
 1218838|Tarkiln Brook|Stream|Rhode Island|44|Providence|007|Georgiaville|05/21/1976||Official|Board Decision|01/01/1930|415832N|0713559W|41.975654|-71.5997866|415511N|0713635W|41.9197222|-71.6097222
 1218839|Tarkiln Pond|Reservoir|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415749N|0713541W|41.9637445|-71.594679|||0.0|0.0
@@ -1387,27 +1387,27 @@
 1218876|Buck Hill|Summit|Rhode Island|44|Providence|007|Thompson|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415833N|0714639W|41.9759557|-71.7775539|||0.0|0.0
 1218878|Cold Spring Brook|Stream|Rhode Island|44|Providence|007|Thompson|05/21/1976||Official|Board Decision|01/01/1930|415906N|0714659W|41.9850979|-71.7831255|415934N|0714626W|41.9927778|-71.7738889
 1218879|Leeson Brook|Stream|Rhode Island|44|Providence|007|Thompson|05/21/1976|08/26/2011|Official|Board Decision|01/01/1972|415858N|0714650W|41.9828758|-71.7806254|420000N|0714715W|42.0|-71.7875
-1218880|Benson Mountain|Summit|Rhode Island|44|Providence|007|Thompson|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415958N|0714742W|41.9995036|-71.7948942|||0.0|0.0
+1218880|Benson Mountain|Summit|Rhode Island|44|Providence|007|Thompson|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415958N|0714742W|41.9995036|-71.7948942|||0.0|0.0
 1218882|Ponaganset Reservoir|Reservoir|Rhode Island|44|Providence|007|Chepachet|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415242N|0714440W|41.8784214|-71.7444637|||0.0|0.0
 1218883|Saunders Brook|Stream|Rhode Island|44|Providence|007|Chepachet|05/21/1976|08/26/2011|Official|Board Decision|01/01/1971|415308N|0714146W|41.8856543|-71.6961786|415337N|0714409W|41.8936111|-71.7358333
 1218884|Wescott Beach|Populated Place|Rhode Island|44|Providence|007|Chepachet|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415311N|0714123W|41.8864876|-71.6897894|||0.0|0.0
 1218885|Keech Pond|Reservoir|Rhode Island|44|Providence|007|Chepachet|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415300N|0714130W|41.8834202|-71.6915508|||0.0|0.0
 1218887|Lake Aldersgate|Reservoir|Rhode Island|44|Providence|007|Chepachet|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415243N|0713950W|41.8787259|-71.6639007|||0.0|0.0
 1218888|Coomer Lake|Reservoir|Rhode Island|44|Providence|007|Georgiaville|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415252N|0713730W|41.8810452|-71.6249334|||0.0|0.0
-1218889|Tourtellotte Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415341N|0713915W|41.8946757|-71.6541879|||0.0|0.0
+1218889|Tourtellotte Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415341N|0713915W|41.8946757|-71.6541879|||0.0|0.0
 1218890|Smith and Sayles Reservoir|Reservoir|Rhode Island|44|Providence|007|Chepachet|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415339N|0714048W|41.8942516|-71.6799928|||0.0|0.0
 1218891|Shingle Mill Pond|Reservoir|Rhode Island|44|Providence|007|Chepachet|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415405N|0714119W|41.9013425|-71.6884759|||0.0|0.0
 1218892|Elbow Rock|Pillar|Rhode Island|44|Providence|007|Chepachet|05/21/1976||Official|Board Decision|01/01/1930|415416N|0714338W|41.9045429|-71.7272907|||0.0|0.0
-1218893|Durfee Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415329N|0714438W|41.8915171|-71.7438725|||0.0|0.0
+1218893|Durfee Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415329N|0714438W|41.8915171|-71.7438725|||0.0|0.0
 1218894|Burlingame Reservoir|Reservoir|Rhode Island|44|Providence|007|Chepachet|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415435N|0714443W|41.9098463|-71.7452773|||0.0|0.0
-1218895|Sprague Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|01/25/2021|Official|Board Decision|01/01/1971|415415N|0714346W|41.9042886|-71.7294919|||0.0|0.0
+1218895|Sprague Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|08/14/2026|Official|Board Decision|01/01/1971|415415N|0714346W|41.9042886|-71.7294919|||0.0|0.0
 1218896|Stingo Brook|Stream|Rhode Island|44|Providence|007|Chepachet|05/21/1976||Official|Board Decision|01/01/1930|415425N|0714040W|41.9070431|-71.6778446|415506N|0714215W|41.9183333|-71.7041667
 1218897|Chepachet|Populated Place|Rhode Island|44|Providence|007|Chepachet|11/01/2023|11/01/2023|Official|Board Decision|01/01/1971|415454N|0714017W|41.9150986|-71.6714555|||0.0|0.0
-1218898|Acote Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415435N|0713939W|41.9098123|-71.6608988|||0.0|0.0
+1218898|Acote Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415435N|0713939W|41.9098123|-71.6608988|||0.0|0.0
 1218899|New Pond|Reservoir|Rhode Island|44|Providence|007|Chepachet|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415431N|0713922W|41.9086042|-71.6559919|||0.0|0.0
 1218900|Spring Grove Pond|Lake|Rhode Island|44|Providence|007|Chepachet|05/21/1976|05/17/2018|Official|Board Decision|01/01/1971|415432N|0713857W|41.9090131|-71.6492984|||0.0|0.0
-1218901|Cooper Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415620N|0713804W|41.9389693|-71.6345305|||0.0|0.0
-1218902|Gazza Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415558N|0713854W|41.932772|-71.6483305|||0.0|0.0
+1218901|Cooper Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415620N|0713804W|41.9389693|-71.6345305|||0.0|0.0
+1218902|Gazza Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415558N|0713854W|41.9327721|-71.6483305|||0.0|0.0
 1218903|Sucker Brook|Stream|Rhode Island|44|Providence|007|Chepachet|05/21/1976||Official|Board Decision|01/01/1930|415515N|0713936W|41.9209319|-71.6600663|415611N|0714015W|41.9363889|-71.6708333
 1218904|Steeres Pond|Reservoir|Rhode Island|44|Providence|007|Chepachet|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415533N|0713953W|41.9258459|-71.6646087|||0.0|0.0
 1218905|Sucker Pond|Reservoir|Rhode Island|44|Providence|007|Chepachet|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415615N|0714005W|41.9374873|-71.6681845|||0.0|0.0
@@ -1415,10 +1415,10 @@
 1218907|Pascoag Reservoir|Reservoir|Rhode Island|44|Providence|007|Chepachet|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415537N|0714302W|41.9269787|-71.7173387|||0.0|0.0
 1218908|Page Island|Island|Rhode Island|44|Providence|007|Chepachet|05/21/1976||Official|Board Decision|01/01/1930|415605N|0714239W|41.9348206|-71.7109013|||0.0|0.0
 1218909|Brandy Brook|Stream|Rhode Island|44|Providence|007|Chepachet|05/21/1976||Official|Board Decision|01/01/1930|415534N|0714309W|41.9262095|-71.7192349|415452N|0714435W|41.9144444|-71.7430556
-1218910|Wolf Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415701N|0714355W|41.9503556|-71.7319677|||0.0|0.0
+1218910|Wolf Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415701N|0714355W|41.9503556|-71.7319677|||0.0|0.0
 1218911|Snake Island|Island|Rhode Island|44|Providence|007|Chepachet|05/21/1976||Official|Board Decision|01/01/1930|415635N|0714248W|41.943154|-71.7134014|||0.0|0.0
 1218912|Pascoag|Populated Place|Rhode Island|44|Providence|007|Chepachet|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415720N|0714208W|41.9556539|-71.7022899|||0.0|0.0
-1218913|Oak Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415722N|0714132W|41.9561689|-71.6921612|||0.0|0.0
+1218913|Oak Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415722N|0714132W|41.9561689|-71.6921612|||0.0|0.0
 1218914|Mapleville|Populated Place|Rhode Island|44|Providence|007|Chepachet|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415653N|0713855W|41.9481541|-71.648677|||0.0|0.0
 1218915|Gilleran Pond|Reservoir|Rhode Island|44|Providence|007|Chepachet|05/21/1976||Official|Board Decision|01/01/1930|415641N|0713847W|41.9448207|-71.6464547|||0.0|0.0
 1218916|Snake Hill|Summit|Rhode Island|44|Providence|007|Chepachet|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415718N|0713820W|41.9550898|-71.6389536|||0.0|0.0
@@ -1455,7 +1455,7 @@
 1218949|Quinnville|Populated Place|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415557N|0712600W|41.9325992|-71.4333916|||0.0|0.0
 1218950|Scott Brook|Stream|Rhode Island|44|Providence|007|Pawtucket|05/21/1976||Official|Board Decision|01/01/1972|415610N|0712553W|41.9362102|-71.4314471|415759N|0712558W|41.9663889|-71.4327778
 1218951|Ashton|Populated Place|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415620N|0712550W|41.938988|-71.4306138|||0.0|0.0
-1218952|Molasses Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415533N|0712625W|41.9258601|-71.4401459|||0.0|0.0
+1218952|Molasses Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415533N|0712625W|41.9258601|-71.4401459|||0.0|0.0
 1218953|Lime Rock|Populated Place|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415543N|0712701W|41.9287102|-71.4503367|||0.0|0.0
 1218954|Town Line Swamp|Swamp|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|08/02/2022|Official|Board Decision|01/01/1930|415557N|0712913W|41.9325245|-71.4870228|||0.0|0.0
 1218955|Woonsocket Reservoir Number Three|Reservoir|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415638N|0712957W|41.943845|-71.4992433|||0.0|0.0
@@ -1465,12 +1465,12 @@
 1218959|Albion|Populated Place|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415704N|0712716W|41.95121|-71.4545037|||0.0|0.0
 1218960|West Sneech Brook|Stream|Rhode Island|44|Providence|007|Pawtucket|05/21/1976||Official|Board Decision|01/01/1930|415654N|0712640W|41.9484323|-71.4445033|415826N|0712643W|41.9738889|-71.4452778
 1218961|Lippitt Estate|Populated Place|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415722N|0712512W|41.9562101|-71.420058|||0.0|0.0
-1218962|Hunting Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415716N|0712456W|41.9544231|-71.4154624|||0.0|0.0
-1218963|Bear Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415644N|0712321W|41.9456207|-71.3891583|||0.0|0.0
+1218962|Hunting Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415716N|0712456W|41.9544231|-71.4154624|||0.0|0.0
+1218963|Bear Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415644N|0712321W|41.9456207|-71.3891583|||0.0|0.0
 1218964|Abbott Run|Populated Place|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415719N|0712320W|41.9553769|-71.3889456|||0.0|0.0
 1218965|Howard Pond|Reservoir|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|05/17/2018|Official|Board Decision|01/01/1972|415724N|0712313W|41.9567674|-71.386924|||0.0|0.0
 1218966|Rawson Pond|Reservoir|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415758N|0712319W|41.9661629|-71.3884952|||0.0|0.0
-1218967|Thompson Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415751N|0712411W|41.9642571|-71.4031122|||0.0|0.0
+1218967|Thompson Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415751N|0712411W|41.9642571|-71.4031122|||0.0|0.0
 1218968|Little Pond|Lake|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415745N|0712518W|41.9624283|-71.4215602|||0.0|0.0
 1218969|Manville|Populated Place|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415811N|0712825W|41.9698209|-71.4736712|||0.0|0.0
 1218970|Laportes Pond|Reservoir|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415756N|0712844W|41.9655829|-71.4788391|||0.0|0.0
@@ -1480,8 +1480,8 @@
 1218974|Crookfall Brook|Stream|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|08/26/2011|Official|Board Decision|01/01/1971|415843N|0712916W|41.9787097|-71.4878384|415655N|0713128W|41.9487098|-71.5245062
 1218975|Cumberland Hill|Populated Place|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415828N|0712801W|41.9745431|-71.4670043|||0.0|0.0
 1218976|Sneech Pond|Lake|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|415855N|0712708W|41.9818829|-71.4521964|||0.0|0.0
-1218977|Copper Mine Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|01/25/2021|Official|Board Decision|01/01/1972|415902N|0712642W|41.9839697|-71.445055|||0.0|0.0
-1218978|Brush Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|415920N|0712528W|41.988979|-71.4245021|||0.0|0.0
+1218977|Copper Mine Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|08/14/2026|Official|Board Decision|01/01/1972|415902N|0712642W|41.9839697|-71.445055|||0.0|0.0
+1218978|Brush Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|415920N|0712528W|41.988979|-71.4245021|||0.0|0.0
 1218979|Ash Swamp|Swamp|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|08/02/2022|Official|Board Decision|01/01/1930|415905N|0712528W|41.9845856|-71.4245275|||0.0|0.0
 1218980|Ash Swamp Brook|Stream|Rhode Island|44|Providence|007|Pawtucket|05/21/1976||Official|Board Decision|01/01/1930|415900N|0712516W|41.9834321|-71.4211694|415919N|0712652W|41.9886111|-71.4477778
 1218981|Long Brook|Stream|Rhode Island|44|Providence|007|Pawtucket|05/21/1976||Official|Board Decision|01/01/1930|415855N|0712447W|41.9820432|-71.4131135|415711N|0712445W|41.9530556|-71.4125
@@ -1491,8 +1491,8 @@
 1218985|Diamond Hill Reservoir|Reservoir|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|05/17/2018|Official|Board Decision|01/01/1971|415953N|0712358W|41.9981774|-71.3993445|||0.0|0.0
 1218986|Arnold Mills Reservoir|Reservoir|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|05/17/2018|Official|Board Decision|01/01/1972|415906N|0712344W|41.9851171|-71.3954459|||0.0|0.0
 1218987|Arnold Mills|Populated Place|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415842N|0712331W|41.9784322|-71.3920016|||0.0|0.0
-1218988|Diamond Hill|Summit|Rhode Island|44|Providence|007|Franklin|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|420001N|0712449W|42.0001631|-71.4136256|||0.0|0.0
-1218989|Beacon Pole Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|01/25/2021|Official|Board Decision|01/01/1972|415942N|0712700W|41.9950355|-71.44993|||0.0|0.0
+1218988|Diamond Hill|Summit|Rhode Island|44|Providence|007|Franklin|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|420001N|0712449W|42.0001631|-71.4136256|||0.0|0.0
+1218989|Beacon Pole Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|05/21/1976|08/14/2026|Official|Board Decision|01/01/1972|415942N|0712700W|41.9950355|-71.44993|||0.0|0.0
 1218990|Darlington|Populated Place|Rhode Island|44|Providence|007|Attleboro|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415306N|0712147W|41.8850999|-71.3631105|||0.0|0.0
 1218992|Big Round Top Pond|Reservoir|Rhode Island|44|Providence|007|Uxbridge|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|420014N|0714201W|42.0039346|-71.700389|||0.0|0.0
 1218993|Little Round Top Pond|Lake|Rhode Island|44|Providence|007|Uxbridge|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|420007N|0714154W|42.0019742|-71.698237|||0.0|0.0
@@ -1505,10 +1505,10 @@
 1219001|Social|Populated Place|Rhode Island|44|Providence|007|Blackstone|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|420014N|0713030W|42.0039872|-71.5083948|||0.0|0.0
 1219002|Social Pond|Lake|Rhode Island|44|Providence|007|Blackstone|05/21/1976||Official|Board Decision|01/01/1930|420019N|0713034W|42.0053761|-71.5095059|||0.0|0.0
 1219005|Sylvestre Pond|Reservoir|Rhode Island|44|Providence|007|Franklin|05/21/1976|05/17/2018|Official|Board Decision|01/01/1971|420010N|0712940W|42.0029037|-71.4944367|||0.0|0.0
-1219006|Cobble Hill|Summit|Rhode Island|44|Providence|007|Franklin|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|420051N|0712845W|42.014039|-71.4791234|||0.0|0.0
+1219006|Cobble Hill|Summit|Rhode Island|44|Providence|007|Franklin|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|420051N|0712845W|42.014039|-71.4791234|||0.0|0.0
 1219007|Darling Pond|Reservoir|Rhode Island|44|Providence|007|Franklin|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|420054N|0712827W|42.0150494|-71.4742446|||0.0|0.0
 1219008|Carls Pond|Lake|Rhode Island|44|Providence|007|Franklin|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|420047N|0712651W|42.01303|-71.4475069|||0.0|0.0
-1219009|Catamint Hill|Summit|Rhode Island|44|Providence|007|Franklin|05/21/1976|11/21/2023|Official|Board Decision|01/01/1971|420015N|0712536W|42.004135|-71.4267133|||0.0|0.0
+1219009|Catamint Hill|Summit|Rhode Island|44|Providence|007|Franklin|05/21/1976|08/14/2026|Official|Board Decision|01/01/1971|420015N|0712536W|42.004135|-71.4267133|||0.0|0.0
 1219010|Pine Swamp|Swamp|Rhode Island|44|Providence|007|Franklin|05/21/1976|08/02/2022|Official|Board Decision|01/01/1930|420027N|0712607W|42.0076242|-71.4353826|||0.0|0.0
 1219011|Burnt Swamp Brook|Stream|Rhode Island|44|Providence|007|Franklin|05/21/1976|05/19/2021|Official|Board Decision|01/01/1971|420015N|0712354W|42.0042654|-71.398391|420236N|0712324W|42.0433333|-71.39
 1219012|East Natick|Populated Place|Rhode Island|44|Kent|003|East Greenwich|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|414307N|0712855W|41.7187117|-71.4820037|||0.0|0.0
@@ -1562,7 +1562,7 @@
 1219302|Corliss Cove|Bay|Rhode Island|44|Providence|007|Providence|08/27/2002|||||414805N|0712356W|41.8014894|-71.3989445|||0.0|0.0
 1219303|Benedict Pond (historical)|Lake|Rhode Island|44|Providence|007|Providence|08/27/2002|||||414828N|0712623W|41.807878|-71.4397799|||0.0|0.0
 1219304|Long Pond (historical)|Lake|Rhode Island|44|Providence|007|Providence|08/27/2002|||||414824N|0712545W|41.806767|-71.4292238|||0.0|0.0
-1219307|Fruit Hill|Summit|Rhode Island|44|Providence|007|Providence|08/27/2002|05/01/2018|Official|Board Decision|01/01/1930|415126N|0712737W|41.8571302|-71.4603157|||0.0|0.0
+1219307|Fruit Hill|Summit|Rhode Island|44|Providence|007|Providence|08/27/2002|08/14/2026|Official|Board Decision|01/01/1930|415126N|0712737W|41.8571302|-71.4603157|||0.0|0.0
 1219308|Merino|Populated Place|Rhode Island|44|Providence|007|Providence|08/27/2002|08/11/2011|Official|Board Decision|02/05/1930|414916N|0712753W|41.8212111|-71.4647812|||0.0|0.0
 1219309|Pocasset|Populated Place|Rhode Island|44|Providence|007|Providence|08/27/2002|06/07/2022||||414519N|0712626W|41.7553784|-71.4406129|||0.0|0.0
 1219310|Sockanosset|Populated Place|Rhode Island|44|Providence|007|Providence|08/27/2002|06/07/2022||||414510N|0712751W|41.7528783|-71.4642252|||0.0|0.0
@@ -1598,20 +1598,20 @@
 1219347|Fruit Hill|Populated Place|Rhode Island|44|Providence|007|Providence|04/01/1991|06/07/2022|Official|Board Decision|01/01/1930|415100N|0712743W|41.8500997|-71.4620034|||0.0|0.0
 1219348|North Providence|Populated Place|Rhode Island|44|Providence|007|Providence|04/01/1991|06/07/2022|Official|Board Decision|01/01/1930|415100N|0712758W|41.8500997|-71.4661703|||0.0|0.0
 1219349|Star Island|Island|Rhode Island|44|Providence|007|Providence|04/01/1991|08/26/2011|Official|Board Decision|01/01/1971|414652N|0712436W|41.7812117|-71.4100561|||0.0|0.0
-1219352|Streeter Hill|Summit|Rhode Island|44|Providence|007|Franklin|04/01/1991|01/25/2021|Official|Board Decision|01/01/1971|420009N|0712309W|42.0025507|-71.3859067|||0.0|0.0
+1219352|Streeter Hill|Summit|Rhode Island|44|Providence|007|Franklin|04/01/1991|08/14/2026|Official|Board Decision|01/01/1971|420009N|0712309W|42.0025507|-71.3859067|||0.0|0.0
 1219353|Manton Pond|Lake|Rhode Island|44|Providence|007|Providence|04/01/1991|05/17/2018|Official|Board Decision|01/01/1930|415014N|0712822W|41.8371337|-71.4729088|||0.0|0.0
 1219354|Mashapaug Brook|Stream|Rhode Island|44|Providence|007|Providence|04/01/1991||Official|Board Decision|01/01/1930|414640N|0712458W|41.7778784|-71.4161674|414722N|0712600W|41.7894444|-71.4333333
 1219355|Manville Pond|Lake|Rhode Island|44|Providence|007|Pawtucket|04/01/1991||Official|Board Decision|01/01/1930|415825N|0712828W|41.9737097|-71.4745046|||0.0|0.0
 1219356|Stump Hill Reservoir|Reservoir|Rhode Island|44|Providence|007|Pawtucket|04/01/1991|05/17/2018|Official|Board Decision|01/01/1972|415312N|0712523W|41.8866639|-71.4229454|||0.0|0.0
 1219357|Sylvys Brook|Stream|Rhode Island|44|Providence|007|Pawtucket|04/01/1991|08/26/2011|Official|Board Decision|01/01/1971|415858N|0712440W|41.9828766|-71.411169|420028N|0712503W|42.0078764|-71.4175584
 1219358|Mill Pond|Lake|Rhode Island|44|Providence|007|Pawtucket|04/01/1991|10/03/2024|Official|Board Decision|01/01/1972|415622N|0712544W|41.939446|-71.428771|||0.0|0.0
-1219359|Mount Pleasant|Summit|Rhode Island|44|Washington|009|Watch Hill|04/01/1991|01/25/2021|Official|Board Decision|01/01/1930|412018N|0714902W|41.3384487|-71.8171381|||0.0|0.0
+1219359|Mount Pleasant|Summit|Rhode Island|44|Washington|009|Watch Hill|04/01/1991|08/14/2026|Official|Board Decision|01/01/1930|412018N|0714902W|41.3384487|-71.8171381|||0.0|0.0
 1219360|Pine Tree Point|Cape|Rhode Island|44|Washington|009|Kingston|04/01/1991||Official|Board Decision|01/01/1930|412455N|0713008W|41.4153798|-71.5022799|||0.0|0.0
 1219361|Pine Swamp Reservoir|Reservoir|Rhode Island|44|Providence|007|North Scituate|04/01/1991|05/17/2018|Official|Board Decision|01/01/1930|414906N|0713415W|41.8182679|-71.5708541|||0.0|0.0
 1219362|Pine Hill Ledge|Bench|Rhode Island|44|Newport|005|Bristol|04/01/1991||Official|Board Decision|01/01/1930|413747N|0712045W|41.6298239|-71.3458858|||0.0|0.0
 1219363|Penivs Rock|Pillar|Rhode Island|44|Bristol|001|Bristol|04/01/1991||Official|Board Decision|01/01/1930|414310N|0711710W|41.719546|-71.2861607|||0.0|0.0
 1219364|Pebbly Beach|Beach|Rhode Island|44|Washington|009|Block Island|04/01/1991|10/28/2014||||411000N|0713303W|41.1667704|-71.5508881|||0.0|0.0
-1219365|Pawtuxet Valley|Valley|Rhode Island|44|Kent|003|East Greenwich|04/01/1991|07/21/2018|Official|Board Decision|01/01/1930|414311N|0712838W|41.719814|-71.4772512|414125N|0713409W|41.6902823|-71.5692086
+1219365|Pawtuxet Valley|Valley|Rhode Island|44|Kent|003|East Greenwich|04/01/1991|08/14/2026|Official|Board Decision|01/01/1930|414311N|0712838W|41.719814|-71.4772512|414125N|0713409W|41.6902823|-71.5692086
 1219366|Pawtucket Falls|Falls|Rhode Island|44|Providence|007|Pawtucket|04/01/1991||Official|Board Decision|01/01/1930|415235N|0712300W|41.8764888|-71.3833891|||0.0|0.0
 1219367|Paquantuck Brook|Stream|Rhode Island|44|Providence|007|Thompson|04/01/1991||Official|Board Decision|01/01/1930|415258N|0714508W|41.8828764|-71.7522915|415311N|0714537W|41.8863889|-71.7602778
 1219368|Pancake Island|Island|Rhode Island|44|Providence|007|Providence|04/01/1991||Official|Board Decision|01/01/1930|414916N|0712305W|41.8212115|-71.3847775|||0.0|0.0
@@ -1624,7 +1624,7 @@
 1219377|Birch Hill (historical)|Summit|Rhode Island|44|Kent|003|Crompton|04/01/1991||Official|Board Decision|01/01/1930|414230N|0713138W|41.7084337|-71.5272834|||0.0|0.0
 1219378|Birch Hill (historical)|Populated Place|Rhode Island|44|Kent|003|Crompton|04/01/1991|06/07/2022|Official|Board Decision|01/01/1930|414250N|0713128W|41.7139893|-71.5245055|||0.0|0.0
 1219379|Bishop Rock|Pillar|Rhode Island|44|Newport|005|Prudence Island|04/01/1991||Official|Board Decision|01/01/1930|413105N|0711953W|41.5181577|-71.3314406|||0.0|0.0
-1219380|Bear Hill|Summit|Rhode Island|44|Washington|009|Watch Hill|04/01/1991|01/25/2021|Official|Board Decision|01/01/1930|411829N|0715119W|41.3080388|-71.8553369|||0.0|0.0
+1219380|Bear Hill|Summit|Rhode Island|44|Washington|009|Watch Hill|04/01/1991|08/14/2026|Official|Board Decision|01/01/1930|411829N|0715119W|41.3080388|-71.8553369|||0.0|0.0
 1219381|Boiling Spring|Spring|Rhode Island|44|Providence|007|Thompson|04/01/1991|07/21/2011|Official|Board Decision|01/01/1930|415900N|0714638W|41.983449|-71.7773133|||0.0|0.0
 1219382|Boiling Spring|Spring|Rhode Island|44|Washington|009|Block Island|04/01/1991||Official|Board Decision|01/01/1930|411007N|0713313W|41.1687148|-71.5536661|||0.0|0.0
 1219383|Boiling Spring|Spring|Rhode Island|44|Providence|007|Georgiaville|04/01/1991||Official|Board Decision|01/01/1930|415736N|0713656W|41.9600984|-71.6156204|||0.0|0.0
@@ -1644,7 +1644,7 @@
 1219402|Cedar Island Peninsula|Cape|Rhode Island|44|Newport|005|Fall River|04/01/1991|09/14/2011|Official|Board Decision|02/05/1930|413848N|0711306W|41.646769|-71.2183802|||0.0|0.0
 1219403|Centerdale Mill Pond|Lake|Rhode Island|44|Providence|007|Providence|04/01/1991||Official|Board Decision|01/01/1930|415138N|0712946W|41.8606551|-71.4961716|||0.0|0.0
 1219404|Charles Rock|Pillar|Rhode Island|44|Washington|009|Wickford|04/01/1991||Official|Board Decision|01/01/1930|413432N|0712620W|41.575657|-71.4389456|||0.0|0.0
-1219407|Cumberland Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|04/01/1991|01/25/2021|Official|Board Decision|01/01/1930|415736N|0712728W|41.9598828|-71.4577292|||0.0|0.0
+1219407|Cumberland Hill|Summit|Rhode Island|44|Providence|007|Pawtucket|04/01/1991|08/14/2026|Official|Board Decision|01/01/1930|415736N|0712728W|41.9598828|-71.4577292|||0.0|0.0
 1219409|Copps Cove|Bay|Rhode Island|44|Providence|007|Providence|04/01/1991||Official|Board Decision|01/01/1930|414653N|0712330W|41.7814896|-71.3917218|||0.0|0.0
 1219411|Crescent Lake|Lake|Rhode Island|44|Kent|003|East Greenwich|04/01/1991||Official|Board Decision|01/01/1930|414103N|0712348W|41.6842679|-71.3967216|||0.0|0.0
 1219415|Coronation Rock|Pillar|Rhode Island|44|Washington|009|Carolina|04/01/1991||Official|Board Decision|01/01/1930|412257N|0713918W|41.3826009|-71.6550629|||0.0|0.0
@@ -1669,7 +1669,7 @@
 1219441|Eden Park|Populated Place|Rhode Island|44|Providence|007|Providence|04/01/1991|06/29/2021|Official|Board Decision|01/01/1971|414625N|0712628W|41.7737116|-71.4411686|||0.0|0.0
 1219442|Blackstone Canal|Canal|Rhode Island|44|Providence|007|Pawtucket|04/01/1991||Official|Board Decision|01/01/1930|415625N|0712613W|41.9403769|-71.4370029|||0.0|0.0
 1219444|Blackstone Rock|Pillar|Rhode Island|44|Kent|003|Bristol|04/01/1991||Official|Board Decision|01/01/1972|414103N|0712211W|41.684268|-71.3697759|||0.0|0.0
-1219445|Bliss Hill|Summit|Rhode Island|44|Newport|005|Prudence Island|04/01/1991|01/25/2021|Official|Board Decision|01/01/1930|413031N|0711759W|41.5086842|-71.2997887|||0.0|0.0
+1219445|Bliss Hill|Summit|Rhode Island|44|Newport|005|Prudence Island|04/01/1991|08/14/2026|Official|Board Decision|01/01/1930|413031N|0711759W|41.5086842|-71.2997887|||0.0|0.0
 1219446|Bluff Point|Cape|Rhode Island|44|Washington|009|East Greenwich|04/01/1991||Official|Board Decision|01/01/1930|413913N|0712458W|41.6537123|-71.416167|||0.0|0.0
 1219447|Boat House Gully|Lake|Rhode Island|44|Newport|005|Newport|04/01/1991||Official|Board Decision|01/01/1930|412707N|0711838W|41.4520473|-71.3106055|||0.0|0.0
 1219448|Bill Island|Island|Rhode Island|44|Washington|009|Kingston|04/01/1991||Official|Board Decision|01/01/1930|412501N|0713008W|41.4170464|-71.5022799|||0.0|0.0
@@ -1701,10 +1701,10 @@
 1219477|Goat Rock Brook|Stream|Rhode Island|44|Providence|007|Thompson|04/01/1991||Official|Board Decision|01/01/1972|415858N|0714650W|41.9828758|-71.7806254|415905N|0714630W|41.9847222|-71.775
 1219478|Goose Nest Spring|Spring|Rhode Island|44|Washington|009|Slocum|04/01/1991||Official|Board Decision|01/01/1972|413354N|0713022W|41.5651011|-71.5061709|||0.0|0.0
 1219481|The Brothers|Bar|Rhode Island|44|Bristol|001|Bristol|04/01/1991|08/05/2011|Official|Board Decision|02/05/1930|414150N|0711734W|41.6973239|-71.2928276|||0.0|0.0
-1219482|Robin Hollow|Valley|Massachusetts|25|Bristol|005|Pawtucket|04/01/1991|12/09/2016|Official|Board Decision|01/01/1972|415521N|0712252W|41.9224611|-71.3811251|415449N|0712300W|41.9135874|-71.3832821
-1219483|Nannaquaket Hill|Summit|Rhode Island|44|Newport|005|Tiverton|04/01/1991|01/25/2021|Official|Board Decision|01/01/1930|413644N|0711006W|41.6121358|-71.1682587|||0.0|0.0
+1219482|Robin Hollow|Valley|Massachusetts|25|Bristol|005|Pawtucket|04/01/1991|08/14/2026|Official|Board Decision|01/01/1972|415521N|0712252W|41.9224611|-71.3811251|415449N|0712300W|41.9135874|-71.3832821
+1219483|Nannaquaket Hill|Summit|Rhode Island|44|Newport|005|Tiverton|04/01/1991|08/14/2026|Official|Board Decision|01/01/1930|413644N|0711006W|41.6121358|-71.1682587|||0.0|0.0
 1219484|Meadow View|Populated Place|Rhode Island|44|Kent|003|East Greenwich|04/01/1991|06/07/2022|Official|Board Decision|01/01/1930|414135N|0712313W|41.6931568|-71.386999|||0.0|0.0
-1219485|Barker Hill|Summit|Rhode Island|44|Newport|005|Tiverton|04/01/1991|01/25/2021|Official|Board Decision|01/01/1930|413048N|0711428W|41.5134274|-71.2411583|||0.0|0.0
+1219485|Barker Hill|Summit|Rhode Island|44|Newport|005|Tiverton|04/01/1991|08/14/2026|Official|Board Decision|01/01/1930|413048N|0711428W|41.5134274|-71.2411583|||0.0|0.0
 1219486|Narragansett Terrace|Populated Place|Rhode Island|44|Newport|005|Wickford|04/01/1991|06/07/2022|Official|Board Decision|01/01/1930|413300N|0712258W|41.5501018|-71.3828319|||0.0|0.0
 1219487|Grayville|Populated Place|Rhode Island|44|Newport|005|Tiverton|04/01/1991|06/07/2022|Official|Board Decision|01/01/1930|413445N|0711128W|41.5792694|-71.1911571|||0.0|0.0
 1219488|East Warren|Populated Place|Rhode Island|44|Bristol|001|Bristol|04/01/1991|06/07/2022|Official|Board Decision|01/01/1930|414350N|0711536W|41.7306573|-71.2600483|||0.0|0.0
@@ -1780,12 +1780,12 @@
 1219563|Spring Grove|Populated Place|Rhode Island|44|Providence|007|Chepachet|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415447N|0713909W|41.9131543|-71.652566|||0.0|0.0
 1219564|Gazzaville|Populated Place|Rhode Island|44|Providence|007|Chepachet|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|415623N|0713848W|41.9398207|-71.6467325|||0.0|0.0
 1219565|Grants Mills|Populated Place|Rhode Island|44|Providence|007|Franklin|05/21/1976|08/26/2011|Official|Board Decision|01/01/1947|420030N|0712458W|42.0083333|-71.4161111|||0.0|0.0
-1219566|Jerimoth Hill|Summit|Rhode Island|44|Providence|007|East Killingly|05/21/1976|01/25/2021|Official|Board Decision|02/05/1930|415058N|0714644W|41.8494158|-71.7788736|||0.0|0.0
+1219566|Jerimoth Hill|Summit|Rhode Island|44|Providence|007|East Killingly|05/21/1976|08/14/2026|Official|Board Decision|02/05/1930|415058N|0714644W|41.8494159|-71.7788736|||0.0|0.0
 1219568|Quonochontaug Pond|Lake|Rhode Island|44|Washington|009|Quonochontaug|05/21/1976||Official|Board Decision|01/01/1930|412030N|0714318W|41.3417672|-71.7217313|||0.0|0.0
 1219569|Beaver River|Stream|Rhode Island|44|Washington|009|Carolina|05/21/1976||Official|Board Decision|01/01/1930|412655N|0713748W|41.4487118|-71.6300631|413427N|0713833W|41.5742668|-71.6425648
 1219570|Whaleboat Point|Cape|Rhode Island|44|Washington|009|Kingston|05/21/1976||Official|Board Decision|01/01/1983|412342N|0713208W|41.3951019|-71.535614|||0.0|0.0
 1219571|Barber Pond|Lake|Rhode Island|44|Washington|009|Slocum|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|413008N|0713353W|41.5022102|-71.5646011|||0.0|0.0
-1219572|Mount Pleasant|Summit|Rhode Island|44|Washington|009|Slocum|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413021N|0713305W|41.5059257|-71.5514493|||0.0|0.0
+1219572|Mount Pleasant|Summit|Rhode Island|44|Washington|009|Slocum|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413021N|0713305W|41.5059257|-71.5514493|||0.0|0.0
 1219573|Hundred Acre Pond|Lake|Rhode Island|44|Washington|009|Slocum|05/21/1976|02/18/2021|Official|Board Decision|01/01/1930|413001N|0713232W|41.5001713|-71.542137|||0.0|0.0
 1219574|Ida Lewis Rock|Pillar|Rhode Island|44|Newport|005|Newport|05/21/1976||Official|Board Decision|01/01/1924|412840N|0711931W|41.4778803|-71.3253288|||0.0|0.0
 1219575|Sachuest Bay|Bay|Rhode Island|44|Newport|005|Newport|05/21/1976||Official|Board Decision|01/01/1930|412857N|0711533W|41.4826028|-71.2592149|||0.0|0.0
@@ -1855,23 +1855,23 @@
 1219819|Reel Point|Cape|Rhode Island|44|Washington|009|Kingston|12/01/1991|08/26/2011|Official|Board Decision|02/05/1930|412414N|0713033W|41.4039909|-71.5092243|||0.0|0.0
 1219821|Little Compton|Populated Place|Rhode Island|44|Newport|005|Tiverton|05/21/1976|06/07/2022|Official|Board Decision|01/01/1963|413036N|0711016W|41.5101032|-71.1711563|||0.0|0.0
 1219824|Balls Point|Cape|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1963|411229N|0713320W|41.2081588|-71.5556112|||0.0|0.0
-1219827|Harbor Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|01/25/2021|Official|Board Decision|01/01/1972|410948N|0713311W|41.1633703|-71.5531503|||0.0|0.0
+1219827|Harbor Hill|Summit|Rhode Island|44|Washington|009|Block Island|05/21/1976|08/14/2026|Official|Board Decision|01/01/1972|410948N|0713311W|41.1633703|-71.5531503|||0.0|0.0
 1219828|Mohegan Bluffs|Cliff|Rhode Island|44|Washington|009|Block Island|05/21/1976||Official|Board Decision|01/01/1930|410906N|0713324W|41.1517705|-71.5567214|||0.0|0.0
 1219831|The Hummocks|Populated Place|Rhode Island|44|Newport|005|Fall River|09/27/2023|09/27/2023|Official|Board Decision|01/01/1930|413809N|0711309W|41.6359356|-71.2192135|||0.0|0.0
 1219833|Howard|Populated Place|Rhode Island|44|Providence|007|East Greenwich|05/21/1976|08/11/2011|Official|Board Decision|01/01/1930|414432N|0712715W|41.7423228|-71.4542246|||0.0|0.0
 1219834|Lone Tree Point|Cape|Rhode Island|44|Washington|009|Wickford|05/21/1976||Official|Board Decision|01/01/1978|413340N|0712605W|41.5612126|-71.4347788|||0.0|0.0
 1219835|State of Rhode Island and Providence Plantations|Civil|Rhode Island|44|Washington|009|Slocum|08/27/2002|08/09/2023|Vacated|Board Decision|01/01/1965|413541N|0713129W|41.5946389|-71.5247235|||0.0|0.0
-1219837|Beacon Hill|Summit|Rhode Island|44|Newport|005|Prudence Island|08/27/2002|01/25/2021||||413044N|0711849W|41.5122149|-71.3137246|||0.0|0.0
+1219837|Beacon Hill|Summit|Rhode Island|44|Newport|005|Prudence Island|08/27/2002|08/14/2026||||413044N|0711849W|41.5122149|-71.3137246|||0.0|0.0
 1219838|Ponaganset (historical)|Populated Place|Rhode Island|44|Providence|007|Clayville|08/27/2002|06/07/2022||||414735N|0714023W|41.793155|-71.6731221|||0.0|0.0
 1219839|Ohio Ledge|Bar|Rhode Island|44|Bristol|001|Bristol|12/01/1991|08/26/2011|Official|Board Decision|02/05/1930|414055N|0711929W|41.682046|-71.3247737|||0.0|0.0
-1219840|Kingston Hill|Summit|Rhode Island|44|Washington|009|Kingston|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412854N|0713119W|41.4815666|-71.5219693|||0.0|0.0
-1219841|Escoheag Hill|Summit|Rhode Island|44|Kent|003|Voluntown|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|413631N|0714625W|41.6086025|-71.773638|||0.0|0.0
+1219840|Kingston Hill|Summit|Rhode Island|44|Washington|009|Kingston|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412854N|0713119W|41.4815666|-71.5219693|||0.0|0.0
+1219841|Escoheag Hill|Summit|Rhode Island|44|Kent|003|Voluntown|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|413631N|0714625W|41.6086025|-71.773638|||0.0|0.0
 1219842|Goat Island|Island|Rhode Island|44|Newport|005|Newport|05/21/1976||Official|Board Decision|01/01/1930|412918N|0711938W|41.4884357|-71.3272736|||0.0|0.0
 1219843|Cold Brook|Stream|Rhode Island|44|Newport|005|Tiverton|05/21/1976||Official|Board Decision|01/01/1930|413110N|0710814W|41.5195479|-71.1372662|413352N|0710923W|41.5644444|-71.1563889
 1219844|Tyler Point|Cape|Rhode Island|44|Bristol|001|Bristol|05/21/1976||Official|Board Decision|01/01/1930|414401N|0711731W|41.7337127|-71.2919943|||0.0|0.0
 1219845|Bishop Point|Cape|Rhode Island|44|Providence|007|Providence|05/21/1976||Official|Board Decision|01/01/1930|415126N|0712229W|41.8573223|-71.3747774|||0.0|0.0
 1219846|Miscoe Lake|Reservoir|Rhode Island|44|Providence|007|Franklin|05/21/1976|05/17/2018|Official|Board Decision|01/01/1971|420052N|0712506W|42.0143081|-71.418458|||0.0|0.0
-1219847|Mount Hope|Summit|Rhode Island|44|Bristol|001|Fall River|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|414026N|0711424W|41.6739824|-71.2400469|||0.0|0.0
+1219847|Mount Hope|Summit|Rhode Island|44|Bristol|001|Fall River|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|414026N|0711424W|41.6739824|-71.2400469|||0.0|0.0
 1219849|Brickyard Pond|Reservoir|Rhode Island|44|Bristol|001|Bristol|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|414404N|0711909W|41.7345534|-71.319303|||0.0|0.0
 1219850|New Shoreham Center|Populated Place|Rhode Island|44|Washington|009|Block Island|08/27/2002|06/07/2022|Official|Board Decision|01/01/1930|411017N|0713438W|41.1714923|-71.5772782|||0.0|0.0
 1219851|Providence|Populated Place|Rhode Island|44|Providence|007|Providence|05/21/1976|01/14/2020|Official|Board Decision|10/07/1931|414926N|0712446W|41.8239891|-71.4128343|||0.0|0.0
@@ -1893,7 +1893,7 @@
 1219869|Seaweed Beach|Populated Place|Rhode Island|44|Washington|009|Narragansett Pier OE S|05/21/1976|08/26/2011|Official|Board Decision|01/01/1930|412215N|0712923W|41.3709358|-71.4897784|||0.0|0.0
 1219870|Champlin Rock|Pillar|Rhode Island|44|Washington|009|Narragansett Pier OE S|05/21/1976||Official|Board Decision|01/01/1930|412203N|0712848W|41.3676026|-71.4800558|||0.0|0.0
 1219871|Peaked Rock|Pillar|Rhode Island|44|Washington|009|Narragansett Pier OE S|05/21/1976||Official|Board Decision|01/01/1930|412221N|0712840W|41.3726025|-71.4778335|||0.0|0.0
-1219872|Bluff Hill|Summit|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412247N|0712927W|41.3798242|-71.4909581|||0.0|0.0
+1219872|Bluff Hill|Summit|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412247N|0712927W|41.3798242|-71.4909581|||0.0|0.0
 1219873|Little League Rock|Pillar|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976||Official|Board Decision|01/01/1930|412247N|0712825W|41.3798247|-71.4736668|||0.0|0.0
 1219874|Point Judith Neck|Cape|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976||Official|Board Decision|01/01/1930|412347N|0712900W|41.3964912|-71.4833898|||0.0|0.0
 1219875|Scarborough Hills|Populated Place|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412319N|0712838W|41.3887135|-71.4772783|||0.0|0.0
@@ -1926,7 +1926,7 @@
 1219902|Little Neck Pond|Lake|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|412617N|0712717W|41.4380452|-71.4546998|||0.0|0.0
 1219903|Pettaquamscutt Cove|Bay|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976||Official|Board Decision|01/01/1930|412645N|0712729W|41.4459354|-71.4581119|||0.0|0.0
 1219904|Gooseberry Island|Island|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|08/11/2011|Official|Board Decision|01/01/1930|412650N|0712734W|41.4473242|-71.4595009|||0.0|0.0
-1219905|Meetinghouse Hill|Summit|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412643N|0712832W|41.4452908|-71.4755714|||0.0|0.0
+1219905|Meetinghouse Hill|Summit|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412643N|0712832W|41.4452908|-71.4755714|||0.0|0.0
 1219906|Indian Run Reservoir|Reservoir|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|02/10/2021|Official|Board Decision|01/01/1930|412644N|0712908W|41.4456454|-71.4855519|||0.0|0.0
 1219907|River Ledge|Bay|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976||Official|Board Decision|01/01/1930|412609N|0712612W|41.4359356|-71.4367219|||0.0|0.0
 1219908|Clump Rocks|Pillar|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976||Official|Board Decision|01/01/1930|412620N|0712621W|41.4389911|-71.439222|||0.0|0.0
@@ -1944,11 +1944,11 @@
 1219920|Indian Lake|Lake|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|02/10/2021|Official|Board Decision|01/01/1961|412848N|0712805W|41.4800179|-71.4680084|||0.0|0.0
 1219922|Bonnet Shores|Populated Place|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412857N|0712517W|41.4826019|-71.4214443|||0.0|0.0
 1219923|Mooresfield|Populated Place|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412926N|0712916W|41.4906571|-71.4878363|||0.0|0.0
-1219924|Rose Hill|Summit|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412921N|0712951W|41.4891954|-71.4974951|||0.0|0.0
+1219924|Rose Hill|Summit|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412921N|0712951W|41.4891954|-71.4974951|||0.0|0.0
 1219925|Indian Lake Shores|Populated Place|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412829N|0712739W|41.474824|-71.4608904|||0.0|0.0
-1219926|McSparran Hill|Summit|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412947N|0712723W|41.496482|-71.4564454|||0.0|0.0
+1219926|McSparran Hill|Summit|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412947N|0712723W|41.496482|-71.4564454|||0.0|0.0
 1219927|Pettaquamscutt Rock|Pillar|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976||Official|Board Decision|01/01/1930|412815N|0712716W|41.4709351|-71.4545011|||0.0|0.0
-1219928|Tower Hill|Summit|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412806N|0712733W|41.468265|-71.4592767|||0.0|0.0
+1219928|Tower Hill|Summit|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412806N|0712733W|41.468265|-71.4592767|||0.0|0.0
 1219929|Pettaquamscutt River|Stream|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976||Official|Board Decision|01/01/1930|412631N|0712627W|41.4420466|-71.4408889|413113N|0712641W|41.5203794|-71.4447791
 1219930|Pettaquamscutt Lake Shores|Populated Place|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412935N|0712645W|41.4931573|-71.4458901|||0.0|0.0
 1219931|Bridgetown|Populated Place|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|06/07/2022|Official|Board Decision|01/01/1930|412914N|0712642W|41.487324|-71.4450566|||0.0|0.0
@@ -1958,10 +1958,10 @@
 1219935|The Bonnet|Cape|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976||Official|Board Decision|01/01/1930|412841N|0712510W|41.4781576|-71.4194997|||0.0|0.0
 1219936|Wesquage Pond|Lake|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|412839N|0712532W|41.4776385|-71.4256462|||0.0|0.0
 1219937|South Ferry|Populated Place|Rhode Island|44|Washington|009|Narragansett Pier|05/21/1976|08/26/2011|Official|Board Decision|02/05/1930|412932N|0712516W|41.492324|-71.4211668|||0.0|0.0
-1219938|Fox Hill|Summit|Rhode Island|44|Newport|005|Narragansett Pier|05/21/1976|01/25/2021|Official|Board Decision|01/01/1930|412929N|0712356W|41.4913332|-71.3987735|||0.0|0.0
+1219938|Fox Hill|Summit|Rhode Island|44|Newport|005|Narragansett Pier|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412929N|0712356W|41.4913332|-71.3987735|||0.0|0.0
 1219939|Fox Hill Pond|Lake|Rhode Island|44|Newport|005|Narragansett Pier|05/21/1976|05/17/2018|Official|Board Decision|01/01/1930|412925N|0712346W|41.4903192|-71.3960041|||0.0|0.0
 1219940|Dutch Island Harbor|Bay|Rhode Island|44|Newport|005|Narragansett Pier|05/21/1976||Official|Board Decision|01/01/1930|412950N|0712333W|41.4973241|-71.3925545|||0.0|0.0
-1219941|Austin Hollow|Valley|Rhode Island|44|Newport|005|Narragansett Pier|05/21/1976|01/23/2017|Official|Board Decision|01/01/1930|412800N|0712340W|41.4667427|-71.3943749|412755N|0712324W|41.4651963|-71.3900879
+1219941|Austin Hollow|Valley|Rhode Island|44|Newport|005|Narragansett Pier|05/21/1976|08/14/2026|Official|Board Decision|01/01/1930|412800N|0712340W|41.4667427|-71.3943749|412755N|0712324W|41.4651963|-71.3900879
 1219942|Newton Rock|Pillar|Rhode Island|44|Newport|005|Narragansett Pier|05/21/1976||Official|Board Decision|01/01/1930|412650N|0712401W|41.4473246|-71.4003316|||0.0|0.0
 1219943|Beavertail Point|Cape|Rhode Island|44|Newport|005|Narragansett Pier|05/21/1976||Official|Board Decision|01/01/1930|412656N|0712358W|41.4489913|-71.3994983|||0.0|0.0
 1219944|Lion Head|Cliff|Rhode Island|44|Newport|005|Narragansett Pier|05/21/1976||Official|Board Decision|01/01/1930|412720N|0712324W|41.455658|-71.3900536|||0.0|0.0
@@ -1983,7 +1983,7 @@
 1219972|Pickerel Point|Cape|Rhode Island|44|Washington|009|Narragansett Pier|04/01/1991||Official|Board Decision|01/01/1930|412700N|0712948W|41.4501018|-71.4967248|||0.0|0.0
 1219973|Bass Rock|Pillar|Rhode Island|44|Newport|005|Narragansett Pier|04/01/1991||Official|Board Decision|01/01/1930|412715N|0712553W|41.4542688|-71.4314442|||0.0|0.0
 1219974|Beach Rock|Pillar|Rhode Island|44|Washington|009|Narragansett Pier|04/01/1991||Official|Board Decision|01/01/1930|412625N|0712540W|41.4403801|-71.4278327|||0.0|0.0
-1219975|Big White Hill|Summit|Rhode Island|44|Washington|009|Narragansett Pier|04/01/1991|01/25/2021|Official|Board Decision|01/01/1930|412512N|0712934W|41.4200702|-71.4927575|||0.0|0.0
+1219975|Big White Hill|Summit|Rhode Island|44|Washington|009|Narragansett Pier|04/01/1991|08/14/2026|Official|Board Decision|01/01/1930|412512N|0712934W|41.4200702|-71.4927575|||0.0|0.0
 1219976|Boiling Lot Cove|Bay|Rhode Island|44|Washington|009|Narragansett Pier|04/01/1991||Official|Board Decision|01/01/1930|412508N|0712931W|41.418991|-71.4920017|||0.0|0.0
 1219977|Bog Rock|Pillar|Rhode Island|44|Washington|009|Narragansett Pier|04/01/1991|08/11/2011|Official|Board Decision|01/01/1930|412412N|0712730W|41.4034357|-71.4583889|||0.0|0.0
 1219978|Cedar Point|Cape|Rhode Island|44|Washington|009|Narragansett Pier|04/01/1991||Official|Board Decision|01/01/1930|412415N|0712936W|41.4042689|-71.4933904|||0.0|0.0

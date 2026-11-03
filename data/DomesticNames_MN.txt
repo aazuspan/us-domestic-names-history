@@ -17075,7 +17075,7 @@
 665150|Unorganized Territory of Northeast Aitkin|Civil|Minnesota|27|Aitkin|001|Island|09/01/1995|08/12/2023||||465624N|0930726W|46.9401205|-93.123825|||0.0|0.0
 665151|Unorganized Territory of Northeast Itasca|Civil|Minnesota|27|Itasca|061|Horsehead Lake|09/01/1995|08/12/2023||||473839N|0932018W|47.6442117|-93.338326|||0.0|0.0
 665152|Unorganized Territory of Northeast Saint Louis|Civil|Minnesota|27|St. Louis|137|Bootleg Lake|09/01/1995|08/12/2023||||480455N|0921129W|48.0819662|-92.1913027|||0.0|0.0
-665153|Township of Northern|Civil|Minnesota|27|Beltrami|007|Turtle River|09/01/1995|08/12/2023||||473246N|0945125W|47.5462355|-94.8570235|||0.0|0.0
+665153|Township of Northern (historical)|Civil|Minnesota|27|Beltrami|007|Turtle River|09/01/1995|08/17/2026||||473246N|0945125W|47.5462355|-94.8570235|||0.0|0.0
 665155|Township of Northfield|Civil|Minnesota|27|Rice|131|Dennison|09/01/1995|08/12/2023||||442508N|0930547W|44.4187776|-93.0965052|||0.0|0.0
 665156|Township of North Fork|Civil|Minnesota|27|Stearns|145|Padua|09/01/1995|08/12/2023||||453235N|0950407W|45.5430666|-95.0685617|||0.0|0.0
 665157|Township of North Germany|Civil|Minnesota|27|Wadena|159|Nimrod SW|09/01/1995|08/12/2023||||463511N|0945803W|46.5865054|-94.9676204|||0.0|0.0
@@ -18115,7 +18115,6 @@
 1776927|Amik Lake|Reservoir|Minnesota|27|Itasca|061|Max|01/12/1998|||||473300N|0940501W|47.5499524|-94.0835545|||0.0|0.0
 1776929|Loon Lake|Reservoir|Minnesota|27|Cass|021|Remer|01/12/1998|||||470612N|0935231W|47.1032863|-93.8752319|||0.0|0.0
 1776933|Welch Lake|Reservoir|Minnesota|27|Itasca|061|Elmwood Island|01/12/1998|||||474800N|0941101W|47.7999537|-94.1835545|||0.0|0.0
-1776935|Rainy Lake|Reservoir|Minnesota|27|Koochiching|071|International Falls|01/12/1998|09/17/2009|Not Official|Board Decision|01/01/1953|483624N|0932407W|48.6066043|-93.4018153|||0.0|0.0
 1776937|Birch River|Reservoir|Minnesota|27|Lake|075|Kangas Bay|01/12/1998|||||474854N|0914701W|47.8149069|-91.7834797|||0.0|0.0
 1776939|Wolf Lake|Reservoir|Minnesota|27|Itasca|061|Hartley Lake|01/12/1998|||||473342N|0931549W|47.5616011|-93.263525|||0.0|0.0
 1776943|Swan Lake|Reservoir|Minnesota|27|Itasca|061|Pengilly|01/12/1998|||||471724N|0931337W|47.2899379|-93.2268681|||0.0|0.0
@@ -20082,3 +20081,4 @@
 2833018|Whiskey Point|Cape|Minnesota|27|St. Louis|137|Blind Pig Island|12/12/2025|12/12/2025|Official|Board Decision|12/11/2025|482603N|0923254W|48.434167|-92.548333|||0.0|0.0
 2833048|Sunrise Lake|Lake|Minnesota|27|Stearns|145|Farming|02/13/2026|02/13/2026|Official|Board Decision|02/12/2026|453355N|0943346W|45.56525|-94.56275|||0.0|0.0
 2833198|Hidden Willow Pond|Lake|Minnesota|27|Rice|131|Lonsdale|06/15/2026|06/15/2026||||442821N|0932423W|44.472591|-93.4063|||0.0|0.0
+2833242|Northern City|Civil|Minnesota|27|Beltrami|007|Turtle River|08/17/2026|08/17/2026||||473246N|0945125W|47.546229|-94.857016|||0.0|0.0
